@@ -1,0 +1,1171 @@
+season,game_id,game_date,home_team_id,home_team,away_team_id,away_team,home_score,away_score,winner,round
+2010-11,41000101,2011-04-16T00:00:00,1610612741,Chicago Bulls,1610612754,Indiana Pacers,104,99,Chicago Bulls,First Round
+2010-11,41000102,2011-04-18T00:00:00,1610612741,Chicago Bulls,1610612754,Indiana Pacers,96,90,Chicago Bulls,First Round
+2010-11,41000103,2011-04-21T00:00:00,1610612754,Indiana Pacers,1610612741,Chicago Bulls,84,88,Chicago Bulls,First Round
+2010-11,41000104,2011-04-23T00:00:00,1610612754,Indiana Pacers,1610612741,Chicago Bulls,89,84,Indiana Pacers,First Round
+2010-11,41000105,2011-04-26T00:00:00,1610612741,Chicago Bulls,1610612754,Indiana Pacers,116,89,Chicago Bulls,First Round
+2010-11,41000111,2011-04-16T00:00:00,1610612748,Miami Heat,1610612755,Philadelphia 76ers,97,89,Miami Heat,First Round
+2010-11,41000112,2011-04-18T00:00:00,1610612748,Miami Heat,1610612755,Philadelphia 76ers,94,73,Miami Heat,First Round
+2010-11,41000113,2011-04-21T00:00:00,1610612755,Philadelphia 76ers,1610612748,Miami Heat,94,100,Miami Heat,First Round
+2010-11,41000114,2011-04-24T00:00:00,1610612755,Philadelphia 76ers,1610612748,Miami Heat,86,82,Philadelphia 76ers,First Round
+2010-11,41000115,2011-04-27T00:00:00,1610612748,Miami Heat,1610612755,Philadelphia 76ers,97,91,Miami Heat,First Round
+2010-11,41000121,2011-04-17T00:00:00,1610612738,Boston Celtics,1610612752,New York Knicks,87,85,Boston Celtics,First Round
+2010-11,41000122,2011-04-19T00:00:00,1610612738,Boston Celtics,1610612752,New York Knicks,96,93,Boston Celtics,First Round
+2010-11,41000123,2011-04-22T00:00:00,1610612752,New York Knicks,1610612738,Boston Celtics,96,113,Boston Celtics,First Round
+2010-11,41000124,2011-04-24T00:00:00,1610612752,New York Knicks,1610612738,Boston Celtics,89,101,Boston Celtics,First Round
+2010-11,41000131,2011-04-16T00:00:00,1610612753,Orlando Magic,1610612737,Atlanta Hawks,93,103,Atlanta Hawks,First Round
+2010-11,41000132,2011-04-19T00:00:00,1610612753,Orlando Magic,1610612737,Atlanta Hawks,88,82,Orlando Magic,First Round
+2010-11,41000133,2011-04-22T00:00:00,1610612737,Atlanta Hawks,1610612753,Orlando Magic,88,84,Atlanta Hawks,First Round
+2010-11,41000134,2011-04-24T00:00:00,1610612737,Atlanta Hawks,1610612753,Orlando Magic,88,85,Atlanta Hawks,First Round
+2010-11,41000135,2011-04-26T00:00:00,1610612753,Orlando Magic,1610612737,Atlanta Hawks,101,76,Orlando Magic,First Round
+2010-11,41000136,2011-04-28T00:00:00,1610612737,Atlanta Hawks,1610612753,Orlando Magic,84,81,Atlanta Hawks,First Round
+2010-11,41000141,2011-04-17T00:00:00,1610612759,San Antonio Spurs,1610612763,Memphis Grizzlies,98,101,Memphis Grizzlies,First Round
+2010-11,41000142,2011-04-20T00:00:00,1610612759,San Antonio Spurs,1610612763,Memphis Grizzlies,93,87,San Antonio Spurs,First Round
+2010-11,41000143,2011-04-23T00:00:00,1610612763,Memphis Grizzlies,1610612759,San Antonio Spurs,91,88,Memphis Grizzlies,First Round
+2010-11,41000144,2011-04-25T00:00:00,1610612763,Memphis Grizzlies,1610612759,San Antonio Spurs,104,86,Memphis Grizzlies,First Round
+2010-11,41000145,2011-04-27T00:00:00,1610612759,San Antonio Spurs,1610612763,Memphis Grizzlies,110,103,San Antonio Spurs,First Round
+2010-11,41000146,2011-04-29T00:00:00,1610612763,Memphis Grizzlies,1610612759,San Antonio Spurs,99,91,Memphis Grizzlies,First Round
+2010-11,41000151,2011-04-17T00:00:00,1610612747,Los Angeles Lakers,1610612740,New Orleans Hornets,100,109,New Orleans Hornets,First Round
+2010-11,41000152,2011-04-20T00:00:00,1610612747,Los Angeles Lakers,1610612740,New Orleans Hornets,87,78,Los Angeles Lakers,First Round
+2010-11,41000153,2011-04-22T00:00:00,1610612740,New Orleans Hornets,1610612747,Los Angeles Lakers,86,100,Los Angeles Lakers,First Round
+2010-11,41000154,2011-04-24T00:00:00,1610612740,New Orleans Hornets,1610612747,Los Angeles Lakers,93,88,New Orleans Hornets,First Round
+2010-11,41000155,2011-04-26T00:00:00,1610612747,Los Angeles Lakers,1610612740,New Orleans Hornets,106,90,Los Angeles Lakers,First Round
+2010-11,41000156,2011-04-28T00:00:00,1610612740,New Orleans Hornets,1610612747,Los Angeles Lakers,80,98,Los Angeles Lakers,First Round
+2010-11,41000161,2011-04-16T00:00:00,1610612742,Dallas Mavericks,1610612757,Portland Trail Blazers,89,81,Dallas Mavericks,First Round
+2010-11,41000162,2011-04-19T00:00:00,1610612742,Dallas Mavericks,1610612757,Portland Trail Blazers,101,89,Dallas Mavericks,First Round
+2010-11,41000163,2011-04-21T00:00:00,1610612757,Portland Trail Blazers,1610612742,Dallas Mavericks,97,92,Portland Trail Blazers,First Round
+2010-11,41000164,2011-04-23T00:00:00,1610612757,Portland Trail Blazers,1610612742,Dallas Mavericks,84,82,Portland Trail Blazers,First Round
+2010-11,41000165,2011-04-25T00:00:00,1610612742,Dallas Mavericks,1610612757,Portland Trail Blazers,93,82,Dallas Mavericks,First Round
+2010-11,41000166,2011-04-28T00:00:00,1610612757,Portland Trail Blazers,1610612742,Dallas Mavericks,96,103,Dallas Mavericks,First Round
+2010-11,41000171,2011-04-17T00:00:00,1610612760,Oklahoma City Thunder,1610612743,Denver Nuggets,107,103,Oklahoma City Thunder,First Round
+2010-11,41000172,2011-04-20T00:00:00,1610612760,Oklahoma City Thunder,1610612743,Denver Nuggets,106,89,Oklahoma City Thunder,First Round
+2010-11,41000173,2011-04-23T00:00:00,1610612743,Denver Nuggets,1610612760,Oklahoma City Thunder,94,97,Oklahoma City Thunder,First Round
+2010-11,41000174,2011-04-25T00:00:00,1610612743,Denver Nuggets,1610612760,Oklahoma City Thunder,104,101,Denver Nuggets,First Round
+2010-11,41000175,2011-04-27T00:00:00,1610612760,Oklahoma City Thunder,1610612743,Denver Nuggets,100,97,Oklahoma City Thunder,First Round
+2010-11,41000201,2011-05-02T00:00:00,1610612741,Chicago Bulls,1610612737,Atlanta Hawks,95,103,Atlanta Hawks,First Round
+2010-11,41000202,2011-05-04T00:00:00,1610612741,Chicago Bulls,1610612737,Atlanta Hawks,86,73,Chicago Bulls,First Round
+2010-11,41000203,2011-05-06T00:00:00,1610612737,Atlanta Hawks,1610612741,Chicago Bulls,82,99,Chicago Bulls,First Round
+2010-11,41000204,2011-05-08T00:00:00,1610612737,Atlanta Hawks,1610612741,Chicago Bulls,100,88,Atlanta Hawks,First Round
+2010-11,41000205,2011-05-10T00:00:00,1610612741,Chicago Bulls,1610612737,Atlanta Hawks,95,83,Chicago Bulls,First Round
+2010-11,41000206,2011-05-12T00:00:00,1610612737,Atlanta Hawks,1610612741,Chicago Bulls,73,93,Chicago Bulls,First Round
+2010-11,41000211,2011-05-01T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,99,90,Miami Heat,First Round
+2010-11,41000212,2011-05-03T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,102,91,Miami Heat,First Round
+2010-11,41000213,2011-05-07T00:00:00,1610612738,Boston Celtics,1610612748,Miami Heat,97,81,Boston Celtics,First Round
+2010-11,41000214,2011-05-09T00:00:00,1610612738,Boston Celtics,1610612748,Miami Heat,90,98,Miami Heat,First Round
+2010-11,41000215,2011-05-11T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,97,87,Miami Heat,First Round
+2010-11,41000221,2011-05-01T00:00:00,1610612760,Oklahoma City Thunder,1610612763,Memphis Grizzlies,101,114,Memphis Grizzlies,First Round
+2010-11,41000222,2011-05-03T00:00:00,1610612760,Oklahoma City Thunder,1610612763,Memphis Grizzlies,111,102,Oklahoma City Thunder,First Round
+2010-11,41000223,2011-05-07T00:00:00,1610612763,Memphis Grizzlies,1610612760,Oklahoma City Thunder,101,93,Memphis Grizzlies,First Round
+2010-11,41000224,2011-05-09T00:00:00,1610612763,Memphis Grizzlies,1610612760,Oklahoma City Thunder,123,133,Oklahoma City Thunder,First Round
+2010-11,41000225,2011-05-11T00:00:00,1610612760,Oklahoma City Thunder,1610612763,Memphis Grizzlies,99,72,Oklahoma City Thunder,First Round
+2010-11,41000226,2011-05-13T00:00:00,1610612763,Memphis Grizzlies,1610612760,Oklahoma City Thunder,95,83,Memphis Grizzlies,First Round
+2010-11,41000227,2011-05-15T00:00:00,1610612760,Oklahoma City Thunder,1610612763,Memphis Grizzlies,105,90,Oklahoma City Thunder,First Round
+2010-11,41000231,2011-05-02T00:00:00,1610612747,Los Angeles Lakers,1610612742,Dallas Mavericks,94,96,Dallas Mavericks,First Round
+2010-11,41000232,2011-05-04T00:00:00,1610612747,Los Angeles Lakers,1610612742,Dallas Mavericks,81,93,Dallas Mavericks,First Round
+2010-11,41000233,2011-05-06T00:00:00,1610612742,Dallas Mavericks,1610612747,Los Angeles Lakers,98,92,Dallas Mavericks,First Round
+2010-11,41000234,2011-05-08T00:00:00,1610612742,Dallas Mavericks,1610612747,Los Angeles Lakers,122,86,Dallas Mavericks,First Round
+2010-11,41000301,2011-05-15T00:00:00,1610612741,Chicago Bulls,1610612748,Miami Heat,103,82,Chicago Bulls,First Round
+2010-11,41000302,2011-05-18T00:00:00,1610612741,Chicago Bulls,1610612748,Miami Heat,75,85,Miami Heat,First Round
+2010-11,41000303,2011-05-22T00:00:00,1610612748,Miami Heat,1610612741,Chicago Bulls,96,85,Miami Heat,First Round
+2010-11,41000304,2011-05-24T00:00:00,1610612748,Miami Heat,1610612741,Chicago Bulls,101,93,Miami Heat,First Round
+2010-11,41000305,2011-05-26T00:00:00,1610612741,Chicago Bulls,1610612748,Miami Heat,80,83,Miami Heat,First Round
+2010-11,41000311,2011-05-17T00:00:00,1610612742,Dallas Mavericks,1610612760,Oklahoma City Thunder,121,112,Dallas Mavericks,First Round
+2010-11,41000312,2011-05-19T00:00:00,1610612742,Dallas Mavericks,1610612760,Oklahoma City Thunder,100,106,Oklahoma City Thunder,First Round
+2010-11,41000313,2011-05-21T00:00:00,1610612760,Oklahoma City Thunder,1610612742,Dallas Mavericks,87,93,Dallas Mavericks,First Round
+2010-11,41000314,2011-05-23T00:00:00,1610612760,Oklahoma City Thunder,1610612742,Dallas Mavericks,105,112,Dallas Mavericks,First Round
+2010-11,41000315,2011-05-25T00:00:00,1610612742,Dallas Mavericks,1610612760,Oklahoma City Thunder,100,96,Dallas Mavericks,First Round
+2010-11,41000401,2011-05-31T00:00:00,1610612748,Miami Heat,1610612742,Dallas Mavericks,92,84,Miami Heat,First Round
+2010-11,41000402,2011-06-02T00:00:00,1610612748,Miami Heat,1610612742,Dallas Mavericks,93,95,Dallas Mavericks,First Round
+2010-11,41000403,2011-06-05T00:00:00,1610612742,Dallas Mavericks,1610612748,Miami Heat,86,88,Miami Heat,First Round
+2010-11,41000404,2011-06-07T00:00:00,1610612742,Dallas Mavericks,1610612748,Miami Heat,86,83,Dallas Mavericks,First Round
+2010-11,41000405,2011-06-09T00:00:00,1610612742,Dallas Mavericks,1610612748,Miami Heat,112,103,Dallas Mavericks,First Round
+2010-11,41000406,2011-06-12T00:00:00,1610612748,Miami Heat,1610612742,Dallas Mavericks,95,105,Dallas Mavericks,First Round
+2011-12,41100101,2012-04-28T00:00:00,1610612741,Chicago Bulls,1610612755,Philadelphia 76ers,103,91,Chicago Bulls,First Round
+2011-12,41100102,2012-05-01T00:00:00,1610612741,Chicago Bulls,1610612755,Philadelphia 76ers,92,109,Philadelphia 76ers,First Round
+2011-12,41100103,2012-05-04T00:00:00,1610612755,Philadelphia 76ers,1610612741,Chicago Bulls,79,74,Philadelphia 76ers,First Round
+2011-12,41100104,2012-05-06T00:00:00,1610612755,Philadelphia 76ers,1610612741,Chicago Bulls,89,82,Philadelphia 76ers,First Round
+2011-12,41100105,2012-05-08T00:00:00,1610612741,Chicago Bulls,1610612755,Philadelphia 76ers,77,69,Chicago Bulls,First Round
+2011-12,41100106,2012-05-10T00:00:00,1610612755,Philadelphia 76ers,1610612741,Chicago Bulls,79,78,Philadelphia 76ers,First Round
+2011-12,41100111,2012-04-28T00:00:00,1610612748,Miami Heat,1610612752,New York Knicks,100,67,Miami Heat,First Round
+2011-12,41100112,2012-04-30T00:00:00,1610612748,Miami Heat,1610612752,New York Knicks,104,94,Miami Heat,First Round
+2011-12,41100113,2012-05-03T00:00:00,1610612752,New York Knicks,1610612748,Miami Heat,70,87,Miami Heat,First Round
+2011-12,41100114,2012-05-06T00:00:00,1610612752,New York Knicks,1610612748,Miami Heat,89,87,New York Knicks,First Round
+2011-12,41100115,2012-05-09T00:00:00,1610612748,Miami Heat,1610612752,New York Knicks,106,94,Miami Heat,First Round
+2011-12,41100121,2012-04-28T00:00:00,1610612754,Indiana Pacers,1610612753,Orlando Magic,77,81,Orlando Magic,First Round
+2011-12,41100122,2012-04-30T00:00:00,1610612754,Indiana Pacers,1610612753,Orlando Magic,93,78,Indiana Pacers,First Round
+2011-12,41100123,2012-05-02T00:00:00,1610612753,Orlando Magic,1610612754,Indiana Pacers,74,97,Indiana Pacers,First Round
+2011-12,41100124,2012-05-05T00:00:00,1610612753,Orlando Magic,1610612754,Indiana Pacers,99,101,Indiana Pacers,First Round
+2011-12,41100125,2012-05-08T00:00:00,1610612754,Indiana Pacers,1610612753,Orlando Magic,105,87,Indiana Pacers,First Round
+2011-12,41100131,2012-04-29T00:00:00,1610612737,Atlanta Hawks,1610612738,Boston Celtics,83,74,Atlanta Hawks,First Round
+2011-12,41100132,2012-05-01T00:00:00,1610612737,Atlanta Hawks,1610612738,Boston Celtics,80,87,Boston Celtics,First Round
+2011-12,41100133,2012-05-04T00:00:00,1610612738,Boston Celtics,1610612737,Atlanta Hawks,90,84,Boston Celtics,First Round
+2011-12,41100134,2012-05-06T00:00:00,1610612738,Boston Celtics,1610612737,Atlanta Hawks,101,79,Boston Celtics,First Round
+2011-12,41100135,2012-05-08T00:00:00,1610612737,Atlanta Hawks,1610612738,Boston Celtics,87,86,Atlanta Hawks,First Round
+2011-12,41100136,2012-05-10T00:00:00,1610612738,Boston Celtics,1610612737,Atlanta Hawks,83,80,Boston Celtics,First Round
+2011-12,41100141,2012-04-29T00:00:00,1610612759,San Antonio Spurs,1610612762,Utah Jazz,106,91,San Antonio Spurs,First Round
+2011-12,41100142,2012-05-02T00:00:00,1610612759,San Antonio Spurs,1610612762,Utah Jazz,114,83,San Antonio Spurs,First Round
+2011-12,41100143,2012-05-05T00:00:00,1610612762,Utah Jazz,1610612759,San Antonio Spurs,90,102,San Antonio Spurs,First Round
+2011-12,41100144,2012-05-07T00:00:00,1610612762,Utah Jazz,1610612759,San Antonio Spurs,81,87,San Antonio Spurs,First Round
+2011-12,41100151,2012-04-28T00:00:00,1610612760,Oklahoma City Thunder,1610612742,Dallas Mavericks,99,98,Oklahoma City Thunder,First Round
+2011-12,41100152,2012-04-30T00:00:00,1610612760,Oklahoma City Thunder,1610612742,Dallas Mavericks,102,99,Oklahoma City Thunder,First Round
+2011-12,41100153,2012-05-03T00:00:00,1610612742,Dallas Mavericks,1610612760,Oklahoma City Thunder,79,95,Oklahoma City Thunder,First Round
+2011-12,41100154,2012-05-05T00:00:00,1610612742,Dallas Mavericks,1610612760,Oklahoma City Thunder,97,103,Oklahoma City Thunder,First Round
+2011-12,41100161,2012-04-29T00:00:00,1610612747,Los Angeles Lakers,1610612743,Denver Nuggets,103,88,Los Angeles Lakers,First Round
+2011-12,41100162,2012-05-01T00:00:00,1610612747,Los Angeles Lakers,1610612743,Denver Nuggets,104,100,Los Angeles Lakers,First Round
+2011-12,41100163,2012-05-04T00:00:00,1610612743,Denver Nuggets,1610612747,Los Angeles Lakers,99,84,Denver Nuggets,First Round
+2011-12,41100164,2012-05-06T00:00:00,1610612743,Denver Nuggets,1610612747,Los Angeles Lakers,88,92,Los Angeles Lakers,First Round
+2011-12,41100165,2012-05-08T00:00:00,1610612747,Los Angeles Lakers,1610612743,Denver Nuggets,99,102,Denver Nuggets,First Round
+2011-12,41100166,2012-05-10T00:00:00,1610612743,Denver Nuggets,1610612747,Los Angeles Lakers,113,96,Denver Nuggets,First Round
+2011-12,41100167,2012-05-12T00:00:00,1610612747,Los Angeles Lakers,1610612743,Denver Nuggets,96,87,Los Angeles Lakers,First Round
+2011-12,41100171,2012-04-29T00:00:00,1610612763,Memphis Grizzlies,1610612746,Los Angeles Clippers,98,99,Los Angeles Clippers,First Round
+2011-12,41100172,2012-05-02T00:00:00,1610612763,Memphis Grizzlies,1610612746,Los Angeles Clippers,105,98,Memphis Grizzlies,First Round
+2011-12,41100173,2012-05-05T00:00:00,1610612746,Los Angeles Clippers,1610612763,Memphis Grizzlies,87,86,Los Angeles Clippers,First Round
+2011-12,41100174,2012-05-07T00:00:00,1610612746,Los Angeles Clippers,1610612763,Memphis Grizzlies,101,97,Los Angeles Clippers,First Round
+2011-12,41100175,2012-05-09T00:00:00,1610612763,Memphis Grizzlies,1610612746,Los Angeles Clippers,92,80,Memphis Grizzlies,First Round
+2011-12,41100176,2012-05-11T00:00:00,1610612746,Los Angeles Clippers,1610612763,Memphis Grizzlies,88,90,Memphis Grizzlies,First Round
+2011-12,41100177,2012-05-13T00:00:00,1610612763,Memphis Grizzlies,1610612746,Los Angeles Clippers,72,82,Los Angeles Clippers,First Round
+2011-12,41100201,2012-05-13T00:00:00,1610612748,Miami Heat,1610612754,Indiana Pacers,95,86,Miami Heat,First Round
+2011-12,41100202,2012-05-15T00:00:00,1610612748,Miami Heat,1610612754,Indiana Pacers,75,78,Indiana Pacers,First Round
+2011-12,41100203,2012-05-17T00:00:00,1610612754,Indiana Pacers,1610612748,Miami Heat,94,75,Indiana Pacers,First Round
+2011-12,41100204,2012-05-20T00:00:00,1610612754,Indiana Pacers,1610612748,Miami Heat,93,101,Miami Heat,First Round
+2011-12,41100205,2012-05-22T00:00:00,1610612748,Miami Heat,1610612754,Indiana Pacers,115,83,Miami Heat,First Round
+2011-12,41100206,2012-05-24T00:00:00,1610612754,Indiana Pacers,1610612748,Miami Heat,93,105,Miami Heat,First Round
+2011-12,41100211,2012-05-12T00:00:00,1610612738,Boston Celtics,1610612755,Philadelphia 76ers,92,91,Boston Celtics,First Round
+2011-12,41100212,2012-05-14T00:00:00,1610612738,Boston Celtics,1610612755,Philadelphia 76ers,81,82,Philadelphia 76ers,First Round
+2011-12,41100213,2012-05-16T00:00:00,1610612755,Philadelphia 76ers,1610612738,Boston Celtics,91,107,Boston Celtics,First Round
+2011-12,41100214,2012-05-18T00:00:00,1610612755,Philadelphia 76ers,1610612738,Boston Celtics,92,83,Philadelphia 76ers,First Round
+2011-12,41100215,2012-05-21T00:00:00,1610612738,Boston Celtics,1610612755,Philadelphia 76ers,101,85,Boston Celtics,First Round
+2011-12,41100216,2012-05-23T00:00:00,1610612755,Philadelphia 76ers,1610612738,Boston Celtics,82,75,Philadelphia 76ers,First Round
+2011-12,41100217,2012-05-26T00:00:00,1610612738,Boston Celtics,1610612755,Philadelphia 76ers,85,75,Boston Celtics,First Round
+2011-12,41100221,2012-05-15T00:00:00,1610612759,San Antonio Spurs,1610612746,Los Angeles Clippers,108,92,San Antonio Spurs,First Round
+2011-12,41100222,2012-05-17T00:00:00,1610612759,San Antonio Spurs,1610612746,Los Angeles Clippers,105,88,San Antonio Spurs,First Round
+2011-12,41100223,2012-05-19T00:00:00,1610612746,Los Angeles Clippers,1610612759,San Antonio Spurs,86,96,San Antonio Spurs,First Round
+2011-12,41100224,2012-05-20T00:00:00,1610612746,Los Angeles Clippers,1610612759,San Antonio Spurs,99,102,San Antonio Spurs,First Round
+2011-12,41100231,2012-05-14T00:00:00,1610612760,Oklahoma City Thunder,1610612747,Los Angeles Lakers,119,90,Oklahoma City Thunder,First Round
+2011-12,41100232,2012-05-16T00:00:00,1610612760,Oklahoma City Thunder,1610612747,Los Angeles Lakers,77,75,Oklahoma City Thunder,First Round
+2011-12,41100233,2012-05-18T00:00:00,1610612747,Los Angeles Lakers,1610612760,Oklahoma City Thunder,99,96,Los Angeles Lakers,First Round
+2011-12,41100234,2012-05-19T00:00:00,1610612747,Los Angeles Lakers,1610612760,Oklahoma City Thunder,100,103,Oklahoma City Thunder,First Round
+2011-12,41100235,2012-05-21T00:00:00,1610612760,Oklahoma City Thunder,1610612747,Los Angeles Lakers,106,90,Oklahoma City Thunder,First Round
+2011-12,41100301,2012-05-28T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,93,79,Miami Heat,First Round
+2011-12,41100302,2012-05-30T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,115,111,Miami Heat,First Round
+2011-12,41100303,2012-06-01T00:00:00,1610612738,Boston Celtics,1610612748,Miami Heat,101,91,Boston Celtics,First Round
+2011-12,41100304,2012-06-03T00:00:00,1610612738,Boston Celtics,1610612748,Miami Heat,93,91,Boston Celtics,First Round
+2011-12,41100305,2012-06-05T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,90,94,Boston Celtics,First Round
+2011-12,41100306,2012-06-07T00:00:00,1610612738,Boston Celtics,1610612748,Miami Heat,79,98,Miami Heat,First Round
+2011-12,41100307,2012-06-09T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,101,88,Miami Heat,First Round
+2011-12,41100311,2012-05-27T00:00:00,1610612759,San Antonio Spurs,1610612760,Oklahoma City Thunder,101,98,San Antonio Spurs,First Round
+2011-12,41100312,2012-05-29T00:00:00,1610612759,San Antonio Spurs,1610612760,Oklahoma City Thunder,120,111,San Antonio Spurs,First Round
+2011-12,41100313,2012-05-31T00:00:00,1610612760,Oklahoma City Thunder,1610612759,San Antonio Spurs,102,82,Oklahoma City Thunder,First Round
+2011-12,41100314,2012-06-02T00:00:00,1610612760,Oklahoma City Thunder,1610612759,San Antonio Spurs,109,103,Oklahoma City Thunder,First Round
+2011-12,41100315,2012-06-04T00:00:00,1610612759,San Antonio Spurs,1610612760,Oklahoma City Thunder,103,108,Oklahoma City Thunder,First Round
+2011-12,41100316,2012-06-06T00:00:00,1610612760,Oklahoma City Thunder,1610612759,San Antonio Spurs,107,99,Oklahoma City Thunder,First Round
+2011-12,41100401,2012-06-12T00:00:00,1610612760,Oklahoma City Thunder,1610612748,Miami Heat,105,94,Oklahoma City Thunder,First Round
+2011-12,41100402,2012-06-14T00:00:00,1610612760,Oklahoma City Thunder,1610612748,Miami Heat,96,100,Miami Heat,First Round
+2011-12,41100403,2012-06-17T00:00:00,1610612748,Miami Heat,1610612760,Oklahoma City Thunder,91,85,Miami Heat,First Round
+2011-12,41100404,2012-06-19T00:00:00,1610612748,Miami Heat,1610612760,Oklahoma City Thunder,104,98,Miami Heat,First Round
+2011-12,41100405,2012-06-21T00:00:00,1610612748,Miami Heat,1610612760,Oklahoma City Thunder,121,106,Miami Heat,First Round
+2012-13,41200101,2013-04-21T00:00:00,1610612748,Miami Heat,1610612749,Milwaukee Bucks,110,87,Miami Heat,First Round
+2012-13,41200102,2013-04-23T00:00:00,1610612748,Miami Heat,1610612749,Milwaukee Bucks,98,86,Miami Heat,First Round
+2012-13,41200103,2013-04-25T00:00:00,1610612749,Milwaukee Bucks,1610612748,Miami Heat,91,104,Miami Heat,First Round
+2012-13,41200104,2013-04-28T00:00:00,1610612749,Milwaukee Bucks,1610612748,Miami Heat,77,88,Miami Heat,First Round
+2012-13,41200111,2013-04-20T00:00:00,1610612752,New York Knicks,1610612738,Boston Celtics,85,78,New York Knicks,First Round
+2012-13,41200112,2013-04-23T00:00:00,1610612752,New York Knicks,1610612738,Boston Celtics,87,71,New York Knicks,First Round
+2012-13,41200113,2013-04-26T00:00:00,1610612738,Boston Celtics,1610612752,New York Knicks,76,90,New York Knicks,First Round
+2012-13,41200114,2013-04-28T00:00:00,1610612738,Boston Celtics,1610612752,New York Knicks,97,90,Boston Celtics,First Round
+2012-13,41200115,2013-05-01T00:00:00,1610612752,New York Knicks,1610612738,Boston Celtics,86,92,Boston Celtics,First Round
+2012-13,41200116,2013-05-03T00:00:00,1610612738,Boston Celtics,1610612752,New York Knicks,80,88,New York Knicks,First Round
+2012-13,41200121,2013-04-21T00:00:00,1610612754,Indiana Pacers,1610612737,Atlanta Hawks,107,90,Indiana Pacers,First Round
+2012-13,41200122,2013-04-24T00:00:00,1610612754,Indiana Pacers,1610612737,Atlanta Hawks,113,98,Indiana Pacers,First Round
+2012-13,41200123,2013-04-27T00:00:00,1610612737,Atlanta Hawks,1610612754,Indiana Pacers,90,69,Atlanta Hawks,First Round
+2012-13,41200124,2013-04-29T00:00:00,1610612737,Atlanta Hawks,1610612754,Indiana Pacers,102,91,Atlanta Hawks,First Round
+2012-13,41200125,2013-05-01T00:00:00,1610612754,Indiana Pacers,1610612737,Atlanta Hawks,106,83,Indiana Pacers,First Round
+2012-13,41200126,2013-05-03T00:00:00,1610612737,Atlanta Hawks,1610612754,Indiana Pacers,73,81,Indiana Pacers,First Round
+2012-13,41200131,2013-04-20T00:00:00,1610612751,Brooklyn Nets,1610612741,Chicago Bulls,106,89,Brooklyn Nets,First Round
+2012-13,41200132,2013-04-22T00:00:00,1610612751,Brooklyn Nets,1610612741,Chicago Bulls,82,90,Chicago Bulls,First Round
+2012-13,41200133,2013-04-25T00:00:00,1610612741,Chicago Bulls,1610612751,Brooklyn Nets,79,76,Chicago Bulls,First Round
+2012-13,41200134,2013-04-27T00:00:00,1610612741,Chicago Bulls,1610612751,Brooklyn Nets,142,134,Chicago Bulls,First Round
+2012-13,41200135,2013-04-29T00:00:00,1610612751,Brooklyn Nets,1610612741,Chicago Bulls,110,91,Brooklyn Nets,First Round
+2012-13,41200136,2013-05-02T00:00:00,1610612741,Chicago Bulls,1610612751,Brooklyn Nets,92,95,Brooklyn Nets,First Round
+2012-13,41200137,2013-05-04T00:00:00,1610612751,Brooklyn Nets,1610612741,Chicago Bulls,93,99,Chicago Bulls,First Round
+2012-13,41200141,2013-04-21T00:00:00,1610612760,Oklahoma City Thunder,1610612745,Houston Rockets,120,91,Oklahoma City Thunder,First Round
+2012-13,41200142,2013-04-24T00:00:00,1610612760,Oklahoma City Thunder,1610612745,Houston Rockets,105,102,Oklahoma City Thunder,First Round
+2012-13,41200143,2013-04-27T00:00:00,1610612745,Houston Rockets,1610612760,Oklahoma City Thunder,101,104,Oklahoma City Thunder,First Round
+2012-13,41200144,2013-04-29T00:00:00,1610612745,Houston Rockets,1610612760,Oklahoma City Thunder,105,103,Houston Rockets,First Round
+2012-13,41200145,2013-05-01T00:00:00,1610612760,Oklahoma City Thunder,1610612745,Houston Rockets,100,107,Houston Rockets,First Round
+2012-13,41200146,2013-05-03T00:00:00,1610612745,Houston Rockets,1610612760,Oklahoma City Thunder,94,103,Oklahoma City Thunder,First Round
+2012-13,41200151,2013-04-21T00:00:00,1610612759,San Antonio Spurs,1610612747,Los Angeles Lakers,91,79,San Antonio Spurs,First Round
+2012-13,41200152,2013-04-24T00:00:00,1610612759,San Antonio Spurs,1610612747,Los Angeles Lakers,102,91,San Antonio Spurs,First Round
+2012-13,41200153,2013-04-26T00:00:00,1610612747,Los Angeles Lakers,1610612759,San Antonio Spurs,89,120,San Antonio Spurs,First Round
+2012-13,41200154,2013-04-28T00:00:00,1610612747,Los Angeles Lakers,1610612759,San Antonio Spurs,82,103,San Antonio Spurs,First Round
+2012-13,41200161,2013-04-20T00:00:00,1610612743,Denver Nuggets,1610612744,Golden State Warriors,97,95,Denver Nuggets,First Round
+2012-13,41200162,2013-04-23T00:00:00,1610612743,Denver Nuggets,1610612744,Golden State Warriors,117,131,Golden State Warriors,First Round
+2012-13,41200163,2013-04-26T00:00:00,1610612744,Golden State Warriors,1610612743,Denver Nuggets,110,108,Golden State Warriors,First Round
+2012-13,41200164,2013-04-28T00:00:00,1610612744,Golden State Warriors,1610612743,Denver Nuggets,115,101,Golden State Warriors,First Round
+2012-13,41200165,2013-04-30T00:00:00,1610612743,Denver Nuggets,1610612744,Golden State Warriors,107,100,Denver Nuggets,First Round
+2012-13,41200166,2013-05-02T00:00:00,1610612744,Golden State Warriors,1610612743,Denver Nuggets,92,88,Golden State Warriors,First Round
+2012-13,41200171,2013-04-20T00:00:00,1610612746,Los Angeles Clippers,1610612763,Memphis Grizzlies,112,91,Los Angeles Clippers,First Round
+2012-13,41200172,2013-04-22T00:00:00,1610612746,Los Angeles Clippers,1610612763,Memphis Grizzlies,93,91,Los Angeles Clippers,First Round
+2012-13,41200173,2013-04-25T00:00:00,1610612763,Memphis Grizzlies,1610612746,Los Angeles Clippers,94,82,Memphis Grizzlies,First Round
+2012-13,41200174,2013-04-27T00:00:00,1610612763,Memphis Grizzlies,1610612746,Los Angeles Clippers,104,83,Memphis Grizzlies,First Round
+2012-13,41200175,2013-04-30T00:00:00,1610612746,Los Angeles Clippers,1610612763,Memphis Grizzlies,93,103,Memphis Grizzlies,First Round
+2012-13,41200176,2013-05-03T00:00:00,1610612763,Memphis Grizzlies,1610612746,Los Angeles Clippers,118,105,Memphis Grizzlies,First Round
+2012-13,41200201,2013-05-06T00:00:00,1610612748,Miami Heat,1610612741,Chicago Bulls,86,93,Chicago Bulls,First Round
+2012-13,41200202,2013-05-08T00:00:00,1610612748,Miami Heat,1610612741,Chicago Bulls,115,78,Miami Heat,First Round
+2012-13,41200203,2013-05-10T00:00:00,1610612741,Chicago Bulls,1610612748,Miami Heat,94,104,Miami Heat,First Round
+2012-13,41200204,2013-05-13T00:00:00,1610612741,Chicago Bulls,1610612748,Miami Heat,65,88,Miami Heat,First Round
+2012-13,41200205,2013-05-15T00:00:00,1610612748,Miami Heat,1610612741,Chicago Bulls,94,91,Miami Heat,First Round
+2012-13,41200211,2013-05-05T00:00:00,1610612752,New York Knicks,1610612754,Indiana Pacers,95,102,Indiana Pacers,First Round
+2012-13,41200212,2013-05-07T00:00:00,1610612752,New York Knicks,1610612754,Indiana Pacers,105,79,New York Knicks,First Round
+2012-13,41200213,2013-05-11T00:00:00,1610612754,Indiana Pacers,1610612752,New York Knicks,82,71,Indiana Pacers,First Round
+2012-13,41200214,2013-05-14T00:00:00,1610612754,Indiana Pacers,1610612752,New York Knicks,93,82,Indiana Pacers,First Round
+2012-13,41200215,2013-05-16T00:00:00,1610612752,New York Knicks,1610612754,Indiana Pacers,85,75,New York Knicks,First Round
+2012-13,41200216,2013-05-18T00:00:00,1610612754,Indiana Pacers,1610612752,New York Knicks,106,99,Indiana Pacers,First Round
+2012-13,41200221,2013-05-05T00:00:00,1610612760,Oklahoma City Thunder,1610612763,Memphis Grizzlies,93,91,Oklahoma City Thunder,First Round
+2012-13,41200222,2013-05-07T00:00:00,1610612760,Oklahoma City Thunder,1610612763,Memphis Grizzlies,93,99,Memphis Grizzlies,First Round
+2012-13,41200223,2013-05-11T00:00:00,1610612763,Memphis Grizzlies,1610612760,Oklahoma City Thunder,87,81,Memphis Grizzlies,First Round
+2012-13,41200224,2013-05-13T00:00:00,1610612763,Memphis Grizzlies,1610612760,Oklahoma City Thunder,103,97,Memphis Grizzlies,First Round
+2012-13,41200225,2013-05-15T00:00:00,1610612760,Oklahoma City Thunder,1610612763,Memphis Grizzlies,84,88,Memphis Grizzlies,First Round
+2012-13,41200231,2013-05-06T00:00:00,1610612759,San Antonio Spurs,1610612744,Golden State Warriors,129,127,San Antonio Spurs,First Round
+2012-13,41200232,2013-05-08T00:00:00,1610612759,San Antonio Spurs,1610612744,Golden State Warriors,91,100,Golden State Warriors,First Round
+2012-13,41200233,2013-05-10T00:00:00,1610612744,Golden State Warriors,1610612759,San Antonio Spurs,92,102,San Antonio Spurs,First Round
+2012-13,41200234,2013-05-12T00:00:00,1610612744,Golden State Warriors,1610612759,San Antonio Spurs,97,87,Golden State Warriors,First Round
+2012-13,41200235,2013-05-14T00:00:00,1610612759,San Antonio Spurs,1610612744,Golden State Warriors,109,91,San Antonio Spurs,First Round
+2012-13,41200236,2013-05-16T00:00:00,1610612744,Golden State Warriors,1610612759,San Antonio Spurs,82,94,San Antonio Spurs,First Round
+2012-13,41200301,2013-05-22T00:00:00,1610612748,Miami Heat,1610612754,Indiana Pacers,103,102,Miami Heat,First Round
+2012-13,41200302,2013-05-24T00:00:00,1610612748,Miami Heat,1610612754,Indiana Pacers,93,97,Indiana Pacers,First Round
+2012-13,41200303,2013-05-26T00:00:00,1610612754,Indiana Pacers,1610612748,Miami Heat,96,114,Miami Heat,First Round
+2012-13,41200304,2013-05-28T00:00:00,1610612754,Indiana Pacers,1610612748,Miami Heat,99,92,Indiana Pacers,First Round
+2012-13,41200305,2013-05-30T00:00:00,1610612748,Miami Heat,1610612754,Indiana Pacers,90,79,Miami Heat,First Round
+2012-13,41200306,2013-06-01T00:00:00,1610612754,Indiana Pacers,1610612748,Miami Heat,91,77,Indiana Pacers,First Round
+2012-13,41200307,2013-06-03T00:00:00,1610612748,Miami Heat,1610612754,Indiana Pacers,99,76,Miami Heat,First Round
+2012-13,41200311,2013-05-19T00:00:00,1610612759,San Antonio Spurs,1610612763,Memphis Grizzlies,105,83,San Antonio Spurs,First Round
+2012-13,41200312,2013-05-21T00:00:00,1610612759,San Antonio Spurs,1610612763,Memphis Grizzlies,93,89,San Antonio Spurs,First Round
+2012-13,41200313,2013-05-25T00:00:00,1610612763,Memphis Grizzlies,1610612759,San Antonio Spurs,93,104,San Antonio Spurs,First Round
+2012-13,41200314,2013-05-27T00:00:00,1610612763,Memphis Grizzlies,1610612759,San Antonio Spurs,86,93,San Antonio Spurs,First Round
+2012-13,41200401,2013-06-06T00:00:00,1610612748,Miami Heat,1610612759,San Antonio Spurs,88,92,San Antonio Spurs,First Round
+2012-13,41200402,2013-06-09T00:00:00,1610612748,Miami Heat,1610612759,San Antonio Spurs,103,84,Miami Heat,First Round
+2012-13,41200403,2013-06-11T00:00:00,1610612759,San Antonio Spurs,1610612748,Miami Heat,113,77,San Antonio Spurs,First Round
+2012-13,41200404,2013-06-13T00:00:00,1610612759,San Antonio Spurs,1610612748,Miami Heat,93,109,Miami Heat,First Round
+2012-13,41200405,2013-06-16T00:00:00,1610612759,San Antonio Spurs,1610612748,Miami Heat,114,104,San Antonio Spurs,First Round
+2012-13,41200406,2013-06-18T00:00:00,1610612748,Miami Heat,1610612759,San Antonio Spurs,103,100,Miami Heat,First Round
+2012-13,41200407,2013-06-20T00:00:00,1610612748,Miami Heat,1610612759,San Antonio Spurs,95,88,Miami Heat,First Round
+2013-14,41300101,2014-04-19T00:00:00,1610612754,Indiana Pacers,1610612737,Atlanta Hawks,93,101,Atlanta Hawks,First Round
+2013-14,41300102,2014-04-22T00:00:00,1610612754,Indiana Pacers,1610612737,Atlanta Hawks,101,85,Indiana Pacers,First Round
+2013-14,41300103,2014-04-24T00:00:00,1610612737,Atlanta Hawks,1610612754,Indiana Pacers,98,85,Atlanta Hawks,First Round
+2013-14,41300104,2014-04-26T00:00:00,1610612737,Atlanta Hawks,1610612754,Indiana Pacers,88,91,Indiana Pacers,First Round
+2013-14,41300105,2014-04-28T00:00:00,1610612754,Indiana Pacers,1610612737,Atlanta Hawks,97,107,Atlanta Hawks,First Round
+2013-14,41300106,2014-05-01T00:00:00,1610612737,Atlanta Hawks,1610612754,Indiana Pacers,88,95,Indiana Pacers,First Round
+2013-14,41300107,2014-05-03T00:00:00,1610612754,Indiana Pacers,1610612737,Atlanta Hawks,92,80,Indiana Pacers,First Round
+2013-14,41300111,2014-04-20T00:00:00,1610612748,Miami Heat,1610612766,Charlotte Bobcats,99,88,Miami Heat,First Round
+2013-14,41300112,2014-04-23T00:00:00,1610612748,Miami Heat,1610612766,Charlotte Bobcats,101,97,Miami Heat,First Round
+2013-14,41300113,2014-04-26T00:00:00,1610612766,Charlotte Bobcats,1610612748,Miami Heat,85,98,Miami Heat,First Round
+2013-14,41300114,2014-04-28T00:00:00,1610612766,Charlotte Bobcats,1610612748,Miami Heat,98,109,Miami Heat,First Round
+2013-14,41300121,2014-04-19T00:00:00,1610612761,Toronto Raptors,1610612751,Brooklyn Nets,87,94,Brooklyn Nets,First Round
+2013-14,41300122,2014-04-22T00:00:00,1610612761,Toronto Raptors,1610612751,Brooklyn Nets,100,95,Toronto Raptors,First Round
+2013-14,41300123,2014-04-25T00:00:00,1610612751,Brooklyn Nets,1610612761,Toronto Raptors,102,98,Brooklyn Nets,First Round
+2013-14,41300124,2014-04-27T00:00:00,1610612751,Brooklyn Nets,1610612761,Toronto Raptors,79,87,Toronto Raptors,First Round
+2013-14,41300125,2014-04-30T00:00:00,1610612761,Toronto Raptors,1610612751,Brooklyn Nets,115,113,Toronto Raptors,First Round
+2013-14,41300126,2014-05-02T00:00:00,1610612751,Brooklyn Nets,1610612761,Toronto Raptors,97,83,Brooklyn Nets,First Round
+2013-14,41300127,2014-05-04T00:00:00,1610612761,Toronto Raptors,1610612751,Brooklyn Nets,103,104,Brooklyn Nets,First Round
+2013-14,41300131,2014-04-20T00:00:00,1610612741,Chicago Bulls,1610612764,Washington Wizards,93,102,Washington Wizards,First Round
+2013-14,41300132,2014-04-22T00:00:00,1610612741,Chicago Bulls,1610612764,Washington Wizards,99,101,Washington Wizards,First Round
+2013-14,41300133,2014-04-25T00:00:00,1610612764,Washington Wizards,1610612741,Chicago Bulls,97,100,Chicago Bulls,First Round
+2013-14,41300134,2014-04-27T00:00:00,1610612764,Washington Wizards,1610612741,Chicago Bulls,98,89,Washington Wizards,First Round
+2013-14,41300135,2014-04-29T00:00:00,1610612741,Chicago Bulls,1610612764,Washington Wizards,69,75,Washington Wizards,First Round
+2013-14,41300141,2014-04-20T00:00:00,1610612759,San Antonio Spurs,1610612742,Dallas Mavericks,90,85,San Antonio Spurs,First Round
+2013-14,41300142,2014-04-23T00:00:00,1610612759,San Antonio Spurs,1610612742,Dallas Mavericks,92,113,Dallas Mavericks,First Round
+2013-14,41300143,2014-04-26T00:00:00,1610612742,Dallas Mavericks,1610612759,San Antonio Spurs,109,108,Dallas Mavericks,First Round
+2013-14,41300144,2014-04-28T00:00:00,1610612742,Dallas Mavericks,1610612759,San Antonio Spurs,89,93,San Antonio Spurs,First Round
+2013-14,41300145,2014-04-30T00:00:00,1610612759,San Antonio Spurs,1610612742,Dallas Mavericks,109,103,San Antonio Spurs,First Round
+2013-14,41300146,2014-05-02T00:00:00,1610612742,Dallas Mavericks,1610612759,San Antonio Spurs,113,111,Dallas Mavericks,First Round
+2013-14,41300147,2014-05-04T00:00:00,1610612759,San Antonio Spurs,1610612742,Dallas Mavericks,119,96,San Antonio Spurs,First Round
+2013-14,41300151,2014-04-19T00:00:00,1610612760,Oklahoma City Thunder,1610612763,Memphis Grizzlies,100,86,Oklahoma City Thunder,First Round
+2013-14,41300152,2014-04-21T00:00:00,1610612760,Oklahoma City Thunder,1610612763,Memphis Grizzlies,105,111,Memphis Grizzlies,First Round
+2013-14,41300153,2014-04-24T00:00:00,1610612763,Memphis Grizzlies,1610612760,Oklahoma City Thunder,98,95,Memphis Grizzlies,First Round
+2013-14,41300154,2014-04-26T00:00:00,1610612763,Memphis Grizzlies,1610612760,Oklahoma City Thunder,89,92,Oklahoma City Thunder,First Round
+2013-14,41300155,2014-04-29T00:00:00,1610612760,Oklahoma City Thunder,1610612763,Memphis Grizzlies,99,100,Memphis Grizzlies,First Round
+2013-14,41300156,2014-05-01T00:00:00,1610612763,Memphis Grizzlies,1610612760,Oklahoma City Thunder,84,104,Oklahoma City Thunder,First Round
+2013-14,41300157,2014-05-03T00:00:00,1610612760,Oklahoma City Thunder,1610612763,Memphis Grizzlies,120,109,Oklahoma City Thunder,First Round
+2013-14,41300161,2014-04-19T00:00:00,1610612746,Los Angeles Clippers,1610612744,Golden State Warriors,105,109,Golden State Warriors,First Round
+2013-14,41300162,2014-04-21T00:00:00,1610612746,Los Angeles Clippers,1610612744,Golden State Warriors,138,98,Los Angeles Clippers,First Round
+2013-14,41300163,2014-04-24T00:00:00,1610612744,Golden State Warriors,1610612746,Los Angeles Clippers,96,98,Los Angeles Clippers,First Round
+2013-14,41300164,2014-04-27T00:00:00,1610612744,Golden State Warriors,1610612746,Los Angeles Clippers,118,97,Golden State Warriors,First Round
+2013-14,41300165,2014-04-29T00:00:00,1610612746,Los Angeles Clippers,1610612744,Golden State Warriors,113,103,Los Angeles Clippers,First Round
+2013-14,41300166,2014-05-01T00:00:00,1610612744,Golden State Warriors,1610612746,Los Angeles Clippers,100,99,Golden State Warriors,First Round
+2013-14,41300167,2014-05-03T00:00:00,1610612746,Los Angeles Clippers,1610612744,Golden State Warriors,126,121,Los Angeles Clippers,First Round
+2013-14,41300171,2014-04-20T00:00:00,1610612745,Houston Rockets,1610612757,Portland Trail Blazers,120,122,Portland Trail Blazers,First Round
+2013-14,41300172,2014-04-23T00:00:00,1610612745,Houston Rockets,1610612757,Portland Trail Blazers,105,112,Portland Trail Blazers,First Round
+2013-14,41300173,2014-04-25T00:00:00,1610612757,Portland Trail Blazers,1610612745,Houston Rockets,116,121,Houston Rockets,First Round
+2013-14,41300174,2014-04-27T00:00:00,1610612757,Portland Trail Blazers,1610612745,Houston Rockets,123,120,Portland Trail Blazers,First Round
+2013-14,41300175,2014-04-30T00:00:00,1610612745,Houston Rockets,1610612757,Portland Trail Blazers,108,98,Houston Rockets,First Round
+2013-14,41300176,2014-05-02T00:00:00,1610612757,Portland Trail Blazers,1610612745,Houston Rockets,99,98,Portland Trail Blazers,First Round
+2013-14,41300201,2014-05-05T00:00:00,1610612754,Indiana Pacers,1610612764,Washington Wizards,96,102,Washington Wizards,First Round
+2013-14,41300202,2014-05-07T00:00:00,1610612754,Indiana Pacers,1610612764,Washington Wizards,86,82,Indiana Pacers,First Round
+2013-14,41300203,2014-05-09T00:00:00,1610612764,Washington Wizards,1610612754,Indiana Pacers,63,85,Indiana Pacers,First Round
+2013-14,41300204,2014-05-11T00:00:00,1610612764,Washington Wizards,1610612754,Indiana Pacers,92,95,Indiana Pacers,First Round
+2013-14,41300205,2014-05-13T00:00:00,1610612754,Indiana Pacers,1610612764,Washington Wizards,79,102,Washington Wizards,First Round
+2013-14,41300206,2014-05-15T00:00:00,1610612764,Washington Wizards,1610612754,Indiana Pacers,80,93,Indiana Pacers,First Round
+2013-14,41300211,2014-05-06T00:00:00,1610612748,Miami Heat,1610612751,Brooklyn Nets,107,86,Miami Heat,First Round
+2013-14,41300212,2014-05-08T00:00:00,1610612748,Miami Heat,1610612751,Brooklyn Nets,94,82,Miami Heat,First Round
+2013-14,41300213,2014-05-10T00:00:00,1610612751,Brooklyn Nets,1610612748,Miami Heat,104,90,Brooklyn Nets,First Round
+2013-14,41300214,2014-05-12T00:00:00,1610612751,Brooklyn Nets,1610612748,Miami Heat,96,102,Miami Heat,First Round
+2013-14,41300215,2014-05-14T00:00:00,1610612748,Miami Heat,1610612751,Brooklyn Nets,96,94,Miami Heat,First Round
+2013-14,41300221,2014-05-06T00:00:00,1610612759,San Antonio Spurs,1610612757,Portland Trail Blazers,116,92,San Antonio Spurs,First Round
+2013-14,41300222,2014-05-08T00:00:00,1610612759,San Antonio Spurs,1610612757,Portland Trail Blazers,114,97,San Antonio Spurs,First Round
+2013-14,41300223,2014-05-10T00:00:00,1610612757,Portland Trail Blazers,1610612759,San Antonio Spurs,103,118,San Antonio Spurs,First Round
+2013-14,41300224,2014-05-12T00:00:00,1610612757,Portland Trail Blazers,1610612759,San Antonio Spurs,103,92,Portland Trail Blazers,First Round
+2013-14,41300225,2014-05-14T00:00:00,1610612759,San Antonio Spurs,1610612757,Portland Trail Blazers,104,82,San Antonio Spurs,First Round
+2013-14,41300231,2014-05-05T00:00:00,1610612760,Oklahoma City Thunder,1610612746,Los Angeles Clippers,105,122,Los Angeles Clippers,First Round
+2013-14,41300232,2014-05-07T00:00:00,1610612760,Oklahoma City Thunder,1610612746,Los Angeles Clippers,112,101,Oklahoma City Thunder,First Round
+2013-14,41300233,2014-05-09T00:00:00,1610612746,Los Angeles Clippers,1610612760,Oklahoma City Thunder,112,118,Oklahoma City Thunder,First Round
+2013-14,41300234,2014-05-11T00:00:00,1610612746,Los Angeles Clippers,1610612760,Oklahoma City Thunder,101,99,Los Angeles Clippers,First Round
+2013-14,41300235,2014-05-13T00:00:00,1610612760,Oklahoma City Thunder,1610612746,Los Angeles Clippers,105,104,Oklahoma City Thunder,First Round
+2013-14,41300236,2014-05-15T00:00:00,1610612746,Los Angeles Clippers,1610612760,Oklahoma City Thunder,98,104,Oklahoma City Thunder,First Round
+2013-14,41300301,2014-05-18T00:00:00,1610612754,Indiana Pacers,1610612748,Miami Heat,107,96,Indiana Pacers,First Round
+2013-14,41300302,2014-05-20T00:00:00,1610612754,Indiana Pacers,1610612748,Miami Heat,83,87,Miami Heat,First Round
+2013-14,41300303,2014-05-24T00:00:00,1610612748,Miami Heat,1610612754,Indiana Pacers,99,87,Miami Heat,First Round
+2013-14,41300304,2014-05-26T00:00:00,1610612748,Miami Heat,1610612754,Indiana Pacers,102,90,Miami Heat,First Round
+2013-14,41300305,2014-05-28T00:00:00,1610612754,Indiana Pacers,1610612748,Miami Heat,93,90,Indiana Pacers,First Round
+2013-14,41300306,2014-05-30T00:00:00,1610612748,Miami Heat,1610612754,Indiana Pacers,117,92,Miami Heat,First Round
+2013-14,41300311,2014-05-19T00:00:00,1610612759,San Antonio Spurs,1610612760,Oklahoma City Thunder,122,105,San Antonio Spurs,First Round
+2013-14,41300312,2014-05-21T00:00:00,1610612759,San Antonio Spurs,1610612760,Oklahoma City Thunder,112,77,San Antonio Spurs,First Round
+2013-14,41300313,2014-05-25T00:00:00,1610612760,Oklahoma City Thunder,1610612759,San Antonio Spurs,106,97,Oklahoma City Thunder,First Round
+2013-14,41300314,2014-05-27T00:00:00,1610612760,Oklahoma City Thunder,1610612759,San Antonio Spurs,105,92,Oklahoma City Thunder,First Round
+2013-14,41300315,2014-05-29T00:00:00,1610612759,San Antonio Spurs,1610612760,Oklahoma City Thunder,117,89,San Antonio Spurs,First Round
+2013-14,41300316,2014-05-31T00:00:00,1610612760,Oklahoma City Thunder,1610612759,San Antonio Spurs,107,112,San Antonio Spurs,First Round
+2013-14,41300401,2014-06-05T00:00:00,1610612759,San Antonio Spurs,1610612748,Miami Heat,110,95,San Antonio Spurs,First Round
+2013-14,41300402,2014-06-08T00:00:00,1610612759,San Antonio Spurs,1610612748,Miami Heat,96,98,Miami Heat,First Round
+2013-14,41300403,2014-06-10T00:00:00,1610612748,Miami Heat,1610612759,San Antonio Spurs,92,111,San Antonio Spurs,First Round
+2013-14,41300404,2014-06-12T00:00:00,1610612748,Miami Heat,1610612759,San Antonio Spurs,86,107,San Antonio Spurs,First Round
+2013-14,41300405,2014-06-15T00:00:00,1610612759,San Antonio Spurs,1610612748,Miami Heat,104,87,San Antonio Spurs,First Round
+2014-15,41400101,2015-04-19T00:00:00,1610612737,Atlanta Hawks,1610612751,Brooklyn Nets,99,92,Atlanta Hawks,First Round
+2014-15,41400102,2015-04-22T00:00:00,1610612737,Atlanta Hawks,1610612751,Brooklyn Nets,96,91,Atlanta Hawks,First Round
+2014-15,41400103,2015-04-25T00:00:00,1610612751,Brooklyn Nets,1610612737,Atlanta Hawks,91,83,Brooklyn Nets,First Round
+2014-15,41400104,2015-04-27T00:00:00,1610612751,Brooklyn Nets,1610612737,Atlanta Hawks,120,115,Brooklyn Nets,First Round
+2014-15,41400105,2015-04-29T00:00:00,1610612737,Atlanta Hawks,1610612751,Brooklyn Nets,107,97,Atlanta Hawks,First Round
+2014-15,41400106,2015-05-01T00:00:00,1610612751,Brooklyn Nets,1610612737,Atlanta Hawks,87,111,Atlanta Hawks,First Round
+2014-15,41400111,2015-04-19T00:00:00,1610612739,Cleveland Cavaliers,1610612738,Boston Celtics,113,100,Cleveland Cavaliers,First Round
+2014-15,41400112,2015-04-21T00:00:00,1610612739,Cleveland Cavaliers,1610612738,Boston Celtics,99,91,Cleveland Cavaliers,First Round
+2014-15,41400113,2015-04-23T00:00:00,1610612738,Boston Celtics,1610612739,Cleveland Cavaliers,95,103,Cleveland Cavaliers,First Round
+2014-15,41400114,2015-04-26T00:00:00,1610612738,Boston Celtics,1610612739,Cleveland Cavaliers,93,101,Cleveland Cavaliers,First Round
+2014-15,41400121,2015-04-18T00:00:00,1610612741,Chicago Bulls,1610612749,Milwaukee Bucks,103,91,Chicago Bulls,First Round
+2014-15,41400122,2015-04-20T00:00:00,1610612741,Chicago Bulls,1610612749,Milwaukee Bucks,91,82,Chicago Bulls,First Round
+2014-15,41400123,2015-04-23T00:00:00,1610612749,Milwaukee Bucks,1610612741,Chicago Bulls,106,113,Chicago Bulls,First Round
+2014-15,41400124,2015-04-25T00:00:00,1610612749,Milwaukee Bucks,1610612741,Chicago Bulls,92,90,Milwaukee Bucks,First Round
+2014-15,41400125,2015-04-27T00:00:00,1610612741,Chicago Bulls,1610612749,Milwaukee Bucks,88,94,Milwaukee Bucks,First Round
+2014-15,41400126,2015-04-30T00:00:00,1610612749,Milwaukee Bucks,1610612741,Chicago Bulls,66,120,Chicago Bulls,First Round
+2014-15,41400131,2015-04-18T00:00:00,1610612761,Toronto Raptors,1610612764,Washington Wizards,86,93,Washington Wizards,First Round
+2014-15,41400132,2015-04-21T00:00:00,1610612761,Toronto Raptors,1610612764,Washington Wizards,106,117,Washington Wizards,First Round
+2014-15,41400133,2015-04-24T00:00:00,1610612764,Washington Wizards,1610612761,Toronto Raptors,106,99,Washington Wizards,First Round
+2014-15,41400134,2015-04-26T00:00:00,1610612764,Washington Wizards,1610612761,Toronto Raptors,125,94,Washington Wizards,First Round
+2014-15,41400141,2015-04-18T00:00:00,1610612744,Golden State Warriors,1610612740,New Orleans Pelicans,106,99,Golden State Warriors,First Round
+2014-15,41400142,2015-04-20T00:00:00,1610612744,Golden State Warriors,1610612740,New Orleans Pelicans,97,87,Golden State Warriors,First Round
+2014-15,41400143,2015-04-23T00:00:00,1610612740,New Orleans Pelicans,1610612744,Golden State Warriors,119,123,Golden State Warriors,First Round
+2014-15,41400144,2015-04-25T00:00:00,1610612740,New Orleans Pelicans,1610612744,Golden State Warriors,98,109,Golden State Warriors,First Round
+2014-15,41400151,2015-04-18T00:00:00,1610612745,Houston Rockets,1610612742,Dallas Mavericks,118,108,Houston Rockets,First Round
+2014-15,41400152,2015-04-21T00:00:00,1610612745,Houston Rockets,1610612742,Dallas Mavericks,111,99,Houston Rockets,First Round
+2014-15,41400153,2015-04-24T00:00:00,1610612742,Dallas Mavericks,1610612745,Houston Rockets,128,130,Houston Rockets,First Round
+2014-15,41400154,2015-04-26T00:00:00,1610612742,Dallas Mavericks,1610612745,Houston Rockets,121,109,Dallas Mavericks,First Round
+2014-15,41400155,2015-04-28T00:00:00,1610612745,Houston Rockets,1610612742,Dallas Mavericks,103,94,Houston Rockets,First Round
+2014-15,41400161,2015-04-19T00:00:00,1610612746,Los Angeles Clippers,1610612759,San Antonio Spurs,107,92,Los Angeles Clippers,First Round
+2014-15,41400162,2015-04-22T00:00:00,1610612746,Los Angeles Clippers,1610612759,San Antonio Spurs,107,111,San Antonio Spurs,First Round
+2014-15,41400163,2015-04-24T00:00:00,1610612759,San Antonio Spurs,1610612746,Los Angeles Clippers,100,73,San Antonio Spurs,First Round
+2014-15,41400164,2015-04-26T00:00:00,1610612759,San Antonio Spurs,1610612746,Los Angeles Clippers,105,114,Los Angeles Clippers,First Round
+2014-15,41400165,2015-04-28T00:00:00,1610612746,Los Angeles Clippers,1610612759,San Antonio Spurs,107,111,San Antonio Spurs,First Round
+2014-15,41400166,2015-04-30T00:00:00,1610612759,San Antonio Spurs,1610612746,Los Angeles Clippers,96,102,Los Angeles Clippers,First Round
+2014-15,41400167,2015-05-02T00:00:00,1610612746,Los Angeles Clippers,1610612759,San Antonio Spurs,111,109,Los Angeles Clippers,First Round
+2014-15,41400171,2015-04-19T00:00:00,1610612763,Memphis Grizzlies,1610612757,Portland Trail Blazers,100,86,Memphis Grizzlies,First Round
+2014-15,41400172,2015-04-22T00:00:00,1610612763,Memphis Grizzlies,1610612757,Portland Trail Blazers,97,82,Memphis Grizzlies,First Round
+2014-15,41400173,2015-04-25T00:00:00,1610612757,Portland Trail Blazers,1610612763,Memphis Grizzlies,109,115,Memphis Grizzlies,First Round
+2014-15,41400174,2015-04-27T00:00:00,1610612757,Portland Trail Blazers,1610612763,Memphis Grizzlies,99,92,Portland Trail Blazers,First Round
+2014-15,41400175,2015-04-29T00:00:00,1610612763,Memphis Grizzlies,1610612757,Portland Trail Blazers,99,93,Memphis Grizzlies,First Round
+2014-15,41400201,2015-05-03T00:00:00,1610612737,Atlanta Hawks,1610612764,Washington Wizards,98,104,Washington Wizards,First Round
+2014-15,41400202,2015-05-05T00:00:00,1610612737,Atlanta Hawks,1610612764,Washington Wizards,106,90,Atlanta Hawks,First Round
+2014-15,41400203,2015-05-09T00:00:00,1610612764,Washington Wizards,1610612737,Atlanta Hawks,103,101,Washington Wizards,First Round
+2014-15,41400204,2015-05-11T00:00:00,1610612764,Washington Wizards,1610612737,Atlanta Hawks,101,106,Atlanta Hawks,First Round
+2014-15,41400205,2015-05-13T00:00:00,1610612737,Atlanta Hawks,1610612764,Washington Wizards,82,81,Atlanta Hawks,First Round
+2014-15,41400206,2015-05-15T00:00:00,1610612764,Washington Wizards,1610612737,Atlanta Hawks,91,94,Atlanta Hawks,First Round
+2014-15,41400211,2015-05-04T00:00:00,1610612739,Cleveland Cavaliers,1610612741,Chicago Bulls,92,99,Chicago Bulls,First Round
+2014-15,41400212,2015-05-06T00:00:00,1610612739,Cleveland Cavaliers,1610612741,Chicago Bulls,106,91,Cleveland Cavaliers,First Round
+2014-15,41400213,2015-05-08T00:00:00,1610612741,Chicago Bulls,1610612739,Cleveland Cavaliers,99,96,Chicago Bulls,First Round
+2014-15,41400214,2015-05-10T00:00:00,1610612741,Chicago Bulls,1610612739,Cleveland Cavaliers,84,86,Cleveland Cavaliers,First Round
+2014-15,41400215,2015-05-12T00:00:00,1610612739,Cleveland Cavaliers,1610612741,Chicago Bulls,106,101,Cleveland Cavaliers,First Round
+2014-15,41400216,2015-05-14T00:00:00,1610612741,Chicago Bulls,1610612739,Cleveland Cavaliers,73,94,Cleveland Cavaliers,First Round
+2014-15,41400221,2015-05-03T00:00:00,1610612744,Golden State Warriors,1610612763,Memphis Grizzlies,101,86,Golden State Warriors,First Round
+2014-15,41400222,2015-05-05T00:00:00,1610612744,Golden State Warriors,1610612763,Memphis Grizzlies,90,97,Memphis Grizzlies,First Round
+2014-15,41400223,2015-05-09T00:00:00,1610612763,Memphis Grizzlies,1610612744,Golden State Warriors,99,89,Memphis Grizzlies,First Round
+2014-15,41400224,2015-05-11T00:00:00,1610612763,Memphis Grizzlies,1610612744,Golden State Warriors,84,101,Golden State Warriors,First Round
+2014-15,41400225,2015-05-13T00:00:00,1610612744,Golden State Warriors,1610612763,Memphis Grizzlies,98,78,Golden State Warriors,First Round
+2014-15,41400226,2015-05-15T00:00:00,1610612763,Memphis Grizzlies,1610612744,Golden State Warriors,95,108,Golden State Warriors,First Round
+2014-15,41400231,2015-05-04T00:00:00,1610612745,Houston Rockets,1610612746,Los Angeles Clippers,101,117,Los Angeles Clippers,First Round
+2014-15,41400232,2015-05-06T00:00:00,1610612745,Houston Rockets,1610612746,Los Angeles Clippers,115,109,Houston Rockets,First Round
+2014-15,41400233,2015-05-08T00:00:00,1610612746,Los Angeles Clippers,1610612745,Houston Rockets,124,99,Los Angeles Clippers,First Round
+2014-15,41400234,2015-05-10T00:00:00,1610612746,Los Angeles Clippers,1610612745,Houston Rockets,128,95,Los Angeles Clippers,First Round
+2014-15,41400235,2015-05-12T00:00:00,1610612745,Houston Rockets,1610612746,Los Angeles Clippers,124,103,Houston Rockets,First Round
+2014-15,41400236,2015-05-14T00:00:00,1610612746,Los Angeles Clippers,1610612745,Houston Rockets,107,119,Houston Rockets,First Round
+2014-15,41400237,2015-05-17T00:00:00,1610612745,Houston Rockets,1610612746,Los Angeles Clippers,113,100,Houston Rockets,First Round
+2014-15,41400301,2015-05-20T00:00:00,1610612737,Atlanta Hawks,1610612739,Cleveland Cavaliers,89,97,Cleveland Cavaliers,First Round
+2014-15,41400302,2015-05-22T00:00:00,1610612737,Atlanta Hawks,1610612739,Cleveland Cavaliers,82,94,Cleveland Cavaliers,First Round
+2014-15,41400303,2015-05-24T00:00:00,1610612739,Cleveland Cavaliers,1610612737,Atlanta Hawks,114,111,Cleveland Cavaliers,First Round
+2014-15,41400304,2015-05-26T00:00:00,1610612739,Cleveland Cavaliers,1610612737,Atlanta Hawks,118,88,Cleveland Cavaliers,First Round
+2014-15,41400311,2015-05-19T00:00:00,1610612744,Golden State Warriors,1610612745,Houston Rockets,110,106,Golden State Warriors,First Round
+2014-15,41400312,2015-05-21T00:00:00,1610612744,Golden State Warriors,1610612745,Houston Rockets,99,98,Golden State Warriors,First Round
+2014-15,41400313,2015-05-23T00:00:00,1610612745,Houston Rockets,1610612744,Golden State Warriors,80,115,Golden State Warriors,First Round
+2014-15,41400314,2015-05-25T00:00:00,1610612745,Houston Rockets,1610612744,Golden State Warriors,128,115,Houston Rockets,First Round
+2014-15,41400315,2015-05-27T00:00:00,1610612744,Golden State Warriors,1610612745,Houston Rockets,104,90,Golden State Warriors,First Round
+2014-15,41400401,2015-06-04T00:00:00,1610612744,Golden State Warriors,1610612739,Cleveland Cavaliers,108,100,Golden State Warriors,First Round
+2014-15,41400402,2015-06-07T00:00:00,1610612744,Golden State Warriors,1610612739,Cleveland Cavaliers,93,95,Cleveland Cavaliers,First Round
+2014-15,41400403,2015-06-09T00:00:00,1610612739,Cleveland Cavaliers,1610612744,Golden State Warriors,96,91,Cleveland Cavaliers,First Round
+2014-15,41400404,2015-06-11T00:00:00,1610612739,Cleveland Cavaliers,1610612744,Golden State Warriors,82,103,Golden State Warriors,First Round
+2014-15,41400405,2015-06-14T00:00:00,1610612744,Golden State Warriors,1610612739,Cleveland Cavaliers,104,91,Golden State Warriors,First Round
+2014-15,41400406,2015-06-16T00:00:00,1610612739,Cleveland Cavaliers,1610612744,Golden State Warriors,97,105,Golden State Warriors,First Round
+2015-16,41500101,2016-04-17T00:00:00,1610612739,Cleveland Cavaliers,1610612765,Detroit Pistons,106,101,Cleveland Cavaliers,First Round
+2015-16,41500102,2016-04-20T00:00:00,1610612739,Cleveland Cavaliers,1610612765,Detroit Pistons,107,90,Cleveland Cavaliers,First Round
+2015-16,41500103,2016-04-22T00:00:00,1610612765,Detroit Pistons,1610612739,Cleveland Cavaliers,91,101,Cleveland Cavaliers,First Round
+2015-16,41500104,2016-04-24T00:00:00,1610612765,Detroit Pistons,1610612739,Cleveland Cavaliers,98,100,Cleveland Cavaliers,First Round
+2015-16,41500111,2016-04-16T00:00:00,1610612761,Toronto Raptors,1610612754,Indiana Pacers,90,100,Indiana Pacers,First Round
+2015-16,41500112,2016-04-18T00:00:00,1610612761,Toronto Raptors,1610612754,Indiana Pacers,98,87,Toronto Raptors,First Round
+2015-16,41500113,2016-04-21T00:00:00,1610612754,Indiana Pacers,1610612761,Toronto Raptors,85,101,Toronto Raptors,First Round
+2015-16,41500114,2016-04-23T00:00:00,1610612754,Indiana Pacers,1610612761,Toronto Raptors,100,83,Indiana Pacers,First Round
+2015-16,41500115,2016-04-26T00:00:00,1610612761,Toronto Raptors,1610612754,Indiana Pacers,102,99,Toronto Raptors,First Round
+2015-16,41500116,2016-04-29T00:00:00,1610612754,Indiana Pacers,1610612761,Toronto Raptors,101,83,Indiana Pacers,First Round
+2015-16,41500117,2016-05-01T00:00:00,1610612761,Toronto Raptors,1610612754,Indiana Pacers,89,84,Toronto Raptors,First Round
+2015-16,41500121,2016-04-17T00:00:00,1610612748,Miami Heat,1610612766,Charlotte Hornets,123,91,Miami Heat,First Round
+2015-16,41500122,2016-04-20T00:00:00,1610612748,Miami Heat,1610612766,Charlotte Hornets,115,103,Miami Heat,First Round
+2015-16,41500123,2016-04-23T00:00:00,1610612766,Charlotte Hornets,1610612748,Miami Heat,96,80,Charlotte Hornets,First Round
+2015-16,41500124,2016-04-25T00:00:00,1610612766,Charlotte Hornets,1610612748,Miami Heat,89,85,Charlotte Hornets,First Round
+2015-16,41500125,2016-04-27T00:00:00,1610612748,Miami Heat,1610612766,Charlotte Hornets,88,90,Charlotte Hornets,First Round
+2015-16,41500126,2016-04-29T00:00:00,1610612766,Charlotte Hornets,1610612748,Miami Heat,90,97,Miami Heat,First Round
+2015-16,41500127,2016-05-01T00:00:00,1610612748,Miami Heat,1610612766,Charlotte Hornets,106,73,Miami Heat,First Round
+2015-16,41500131,2016-04-16T00:00:00,1610612737,Atlanta Hawks,1610612738,Boston Celtics,102,101,Atlanta Hawks,First Round
+2015-16,41500132,2016-04-19T00:00:00,1610612737,Atlanta Hawks,1610612738,Boston Celtics,89,72,Atlanta Hawks,First Round
+2015-16,41500133,2016-04-22T00:00:00,1610612738,Boston Celtics,1610612737,Atlanta Hawks,111,103,Boston Celtics,First Round
+2015-16,41500134,2016-04-24T00:00:00,1610612738,Boston Celtics,1610612737,Atlanta Hawks,104,95,Boston Celtics,First Round
+2015-16,41500135,2016-04-26T00:00:00,1610612737,Atlanta Hawks,1610612738,Boston Celtics,110,83,Atlanta Hawks,First Round
+2015-16,41500136,2016-04-28T00:00:00,1610612738,Boston Celtics,1610612737,Atlanta Hawks,92,104,Atlanta Hawks,First Round
+2015-16,41500141,2016-04-16T00:00:00,1610612744,Golden State Warriors,1610612745,Houston Rockets,104,78,Golden State Warriors,First Round
+2015-16,41500142,2016-04-18T00:00:00,1610612744,Golden State Warriors,1610612745,Houston Rockets,115,106,Golden State Warriors,First Round
+2015-16,41500143,2016-04-21T00:00:00,1610612745,Houston Rockets,1610612744,Golden State Warriors,97,96,Houston Rockets,First Round
+2015-16,41500144,2016-04-24T00:00:00,1610612745,Houston Rockets,1610612744,Golden State Warriors,94,121,Golden State Warriors,First Round
+2015-16,41500145,2016-04-27T00:00:00,1610612744,Golden State Warriors,1610612745,Houston Rockets,114,81,Golden State Warriors,First Round
+2015-16,41500151,2016-04-17T00:00:00,1610612759,San Antonio Spurs,1610612763,Memphis Grizzlies,106,74,San Antonio Spurs,First Round
+2015-16,41500152,2016-04-19T00:00:00,1610612759,San Antonio Spurs,1610612763,Memphis Grizzlies,94,68,San Antonio Spurs,First Round
+2015-16,41500153,2016-04-22T00:00:00,1610612763,Memphis Grizzlies,1610612759,San Antonio Spurs,87,96,San Antonio Spurs,First Round
+2015-16,41500154,2016-04-24T00:00:00,1610612763,Memphis Grizzlies,1610612759,San Antonio Spurs,95,116,San Antonio Spurs,First Round
+2015-16,41500161,2016-04-16T00:00:00,1610612760,Oklahoma City Thunder,1610612742,Dallas Mavericks,108,70,Oklahoma City Thunder,First Round
+2015-16,41500162,2016-04-18T00:00:00,1610612760,Oklahoma City Thunder,1610612742,Dallas Mavericks,84,85,Dallas Mavericks,First Round
+2015-16,41500163,2016-04-21T00:00:00,1610612742,Dallas Mavericks,1610612760,Oklahoma City Thunder,102,131,Oklahoma City Thunder,First Round
+2015-16,41500164,2016-04-23T00:00:00,1610612742,Dallas Mavericks,1610612760,Oklahoma City Thunder,108,119,Oklahoma City Thunder,First Round
+2015-16,41500165,2016-04-25T00:00:00,1610612760,Oklahoma City Thunder,1610612742,Dallas Mavericks,118,104,Oklahoma City Thunder,First Round
+2015-16,41500171,2016-04-17T00:00:00,1610612746,LA Clippers,1610612757,Portland Trail Blazers,115,95,LA Clippers,First Round
+2015-16,41500172,2016-04-20T00:00:00,1610612746,LA Clippers,1610612757,Portland Trail Blazers,102,81,LA Clippers,First Round
+2015-16,41500173,2016-04-23T00:00:00,1610612757,Portland Trail Blazers,1610612746,LA Clippers,96,88,Portland Trail Blazers,First Round
+2015-16,41500174,2016-04-25T00:00:00,1610612757,Portland Trail Blazers,1610612746,LA Clippers,98,84,Portland Trail Blazers,First Round
+2015-16,41500175,2016-04-27T00:00:00,1610612746,LA Clippers,1610612757,Portland Trail Blazers,98,108,Portland Trail Blazers,First Round
+2015-16,41500176,2016-04-29T00:00:00,1610612757,Portland Trail Blazers,1610612746,LA Clippers,106,103,Portland Trail Blazers,First Round
+2015-16,41500201,2016-05-02T00:00:00,1610612739,Cleveland Cavaliers,1610612737,Atlanta Hawks,104,93,Cleveland Cavaliers,First Round
+2015-16,41500202,2016-05-04T00:00:00,1610612739,Cleveland Cavaliers,1610612737,Atlanta Hawks,123,98,Cleveland Cavaliers,First Round
+2015-16,41500203,2016-05-06T00:00:00,1610612737,Atlanta Hawks,1610612739,Cleveland Cavaliers,108,121,Cleveland Cavaliers,First Round
+2015-16,41500204,2016-05-08T00:00:00,1610612737,Atlanta Hawks,1610612739,Cleveland Cavaliers,99,100,Cleveland Cavaliers,First Round
+2015-16,41500211,2016-05-03T00:00:00,1610612761,Toronto Raptors,1610612748,Miami Heat,96,102,Miami Heat,First Round
+2015-16,41500212,2016-05-05T00:00:00,1610612761,Toronto Raptors,1610612748,Miami Heat,96,92,Toronto Raptors,First Round
+2015-16,41500213,2016-05-07T00:00:00,1610612748,Miami Heat,1610612761,Toronto Raptors,91,95,Toronto Raptors,First Round
+2015-16,41500214,2016-05-09T00:00:00,1610612748,Miami Heat,1610612761,Toronto Raptors,94,87,Miami Heat,First Round
+2015-16,41500215,2016-05-11T00:00:00,1610612761,Toronto Raptors,1610612748,Miami Heat,99,91,Toronto Raptors,First Round
+2015-16,41500216,2016-05-13T00:00:00,1610612748,Miami Heat,1610612761,Toronto Raptors,103,91,Miami Heat,First Round
+2015-16,41500217,2016-05-15T00:00:00,1610612761,Toronto Raptors,1610612748,Miami Heat,116,89,Toronto Raptors,First Round
+2015-16,41500221,2016-05-01T00:00:00,1610612744,Golden State Warriors,1610612757,Portland Trail Blazers,118,106,Golden State Warriors,First Round
+2015-16,41500222,2016-05-03T00:00:00,1610612744,Golden State Warriors,1610612757,Portland Trail Blazers,110,99,Golden State Warriors,First Round
+2015-16,41500223,2016-05-07T00:00:00,1610612757,Portland Trail Blazers,1610612744,Golden State Warriors,120,108,Portland Trail Blazers,First Round
+2015-16,41500224,2016-05-09T00:00:00,1610612757,Portland Trail Blazers,1610612744,Golden State Warriors,125,132,Golden State Warriors,First Round
+2015-16,41500225,2016-05-11T00:00:00,1610612744,Golden State Warriors,1610612757,Portland Trail Blazers,125,121,Golden State Warriors,First Round
+2015-16,41500231,2016-04-30T00:00:00,1610612759,San Antonio Spurs,1610612760,Oklahoma City Thunder,124,92,San Antonio Spurs,First Round
+2015-16,41500232,2016-05-02T00:00:00,1610612759,San Antonio Spurs,1610612760,Oklahoma City Thunder,97,98,Oklahoma City Thunder,First Round
+2015-16,41500233,2016-05-06T00:00:00,1610612760,Oklahoma City Thunder,1610612759,San Antonio Spurs,96,100,San Antonio Spurs,First Round
+2015-16,41500234,2016-05-08T00:00:00,1610612760,Oklahoma City Thunder,1610612759,San Antonio Spurs,111,97,Oklahoma City Thunder,First Round
+2015-16,41500235,2016-05-10T00:00:00,1610612759,San Antonio Spurs,1610612760,Oklahoma City Thunder,91,95,Oklahoma City Thunder,First Round
+2015-16,41500236,2016-05-12T00:00:00,1610612760,Oklahoma City Thunder,1610612759,San Antonio Spurs,113,99,Oklahoma City Thunder,First Round
+2015-16,41500301,2016-05-17T00:00:00,1610612739,Cleveland Cavaliers,1610612761,Toronto Raptors,115,84,Cleveland Cavaliers,First Round
+2015-16,41500302,2016-05-19T00:00:00,1610612739,Cleveland Cavaliers,1610612761,Toronto Raptors,108,89,Cleveland Cavaliers,First Round
+2015-16,41500303,2016-05-21T00:00:00,1610612761,Toronto Raptors,1610612739,Cleveland Cavaliers,99,84,Toronto Raptors,First Round
+2015-16,41500304,2016-05-23T00:00:00,1610612761,Toronto Raptors,1610612739,Cleveland Cavaliers,105,99,Toronto Raptors,First Round
+2015-16,41500305,2016-05-25T00:00:00,1610612739,Cleveland Cavaliers,1610612761,Toronto Raptors,116,78,Cleveland Cavaliers,First Round
+2015-16,41500306,2016-05-27T00:00:00,1610612761,Toronto Raptors,1610612739,Cleveland Cavaliers,87,113,Cleveland Cavaliers,First Round
+2015-16,41500311,2016-05-16T00:00:00,1610612744,Golden State Warriors,1610612760,Oklahoma City Thunder,102,108,Oklahoma City Thunder,First Round
+2015-16,41500312,2016-05-18T00:00:00,1610612744,Golden State Warriors,1610612760,Oklahoma City Thunder,118,91,Golden State Warriors,First Round
+2015-16,41500313,2016-05-22T00:00:00,1610612760,Oklahoma City Thunder,1610612744,Golden State Warriors,133,105,Oklahoma City Thunder,First Round
+2015-16,41500314,2016-05-24T00:00:00,1610612760,Oklahoma City Thunder,1610612744,Golden State Warriors,118,94,Oklahoma City Thunder,First Round
+2015-16,41500315,2016-05-26T00:00:00,1610612744,Golden State Warriors,1610612760,Oklahoma City Thunder,120,111,Golden State Warriors,First Round
+2015-16,41500316,2016-05-28T00:00:00,1610612760,Oklahoma City Thunder,1610612744,Golden State Warriors,101,108,Golden State Warriors,First Round
+2015-16,41500317,2016-05-30T00:00:00,1610612744,Golden State Warriors,1610612760,Oklahoma City Thunder,96,88,Golden State Warriors,First Round
+2015-16,41500401,2016-06-02T00:00:00,1610612744,Golden State Warriors,1610612739,Cleveland Cavaliers,104,89,Golden State Warriors,First Round
+2015-16,41500402,2016-06-05T00:00:00,1610612744,Golden State Warriors,1610612739,Cleveland Cavaliers,110,77,Golden State Warriors,First Round
+2015-16,41500403,2016-06-08T00:00:00,1610612739,Cleveland Cavaliers,1610612744,Golden State Warriors,120,90,Cleveland Cavaliers,First Round
+2015-16,41500404,2016-06-10T00:00:00,1610612739,Cleveland Cavaliers,1610612744,Golden State Warriors,97,108,Golden State Warriors,First Round
+2015-16,41500405,2016-06-13T00:00:00,1610612744,Golden State Warriors,1610612739,Cleveland Cavaliers,97,112,Cleveland Cavaliers,First Round
+2015-16,41500406,2016-06-16T00:00:00,1610612739,Cleveland Cavaliers,1610612744,Golden State Warriors,115,101,Cleveland Cavaliers,First Round
+2015-16,41500407,2016-06-19T00:00:00,1610612744,Golden State Warriors,1610612739,Cleveland Cavaliers,89,93,Cleveland Cavaliers,First Round
+2016-17,41600101,2017-04-16T00:00:00,1610612738,Boston Celtics,1610612741,Chicago Bulls,102,106,Chicago Bulls,First Round
+2016-17,41600102,2017-04-18T00:00:00,1610612738,Boston Celtics,1610612741,Chicago Bulls,97,111,Chicago Bulls,First Round
+2016-17,41600103,2017-04-21T00:00:00,1610612741,Chicago Bulls,1610612738,Boston Celtics,87,104,Boston Celtics,First Round
+2016-17,41600104,2017-04-23T00:00:00,1610612741,Chicago Bulls,1610612738,Boston Celtics,95,104,Boston Celtics,First Round
+2016-17,41600105,2017-04-26T00:00:00,1610612738,Boston Celtics,1610612741,Chicago Bulls,108,97,Boston Celtics,First Round
+2016-17,41600106,2017-04-28T00:00:00,1610612741,Chicago Bulls,1610612738,Boston Celtics,83,105,Boston Celtics,First Round
+2016-17,41600111,2017-04-15T00:00:00,1610612739,Cleveland Cavaliers,1610612754,Indiana Pacers,109,108,Cleveland Cavaliers,First Round
+2016-17,41600112,2017-04-17T00:00:00,1610612739,Cleveland Cavaliers,1610612754,Indiana Pacers,117,111,Cleveland Cavaliers,First Round
+2016-17,41600113,2017-04-20T00:00:00,1610612754,Indiana Pacers,1610612739,Cleveland Cavaliers,114,119,Cleveland Cavaliers,First Round
+2016-17,41600114,2017-04-23T00:00:00,1610612754,Indiana Pacers,1610612739,Cleveland Cavaliers,102,106,Cleveland Cavaliers,First Round
+2016-17,41600121,2017-04-15T00:00:00,1610612761,Toronto Raptors,1610612749,Milwaukee Bucks,83,97,Milwaukee Bucks,First Round
+2016-17,41600122,2017-04-18T00:00:00,1610612761,Toronto Raptors,1610612749,Milwaukee Bucks,106,100,Toronto Raptors,First Round
+2016-17,41600123,2017-04-20T00:00:00,1610612749,Milwaukee Bucks,1610612761,Toronto Raptors,104,77,Milwaukee Bucks,First Round
+2016-17,41600124,2017-04-22T00:00:00,1610612749,Milwaukee Bucks,1610612761,Toronto Raptors,76,87,Toronto Raptors,First Round
+2016-17,41600125,2017-04-24T00:00:00,1610612761,Toronto Raptors,1610612749,Milwaukee Bucks,118,93,Toronto Raptors,First Round
+2016-17,41600126,2017-04-27T00:00:00,1610612749,Milwaukee Bucks,1610612761,Toronto Raptors,89,92,Toronto Raptors,First Round
+2016-17,41600131,2017-04-16T00:00:00,1610612764,Washington Wizards,1610612737,Atlanta Hawks,114,107,Washington Wizards,First Round
+2016-17,41600132,2017-04-19T00:00:00,1610612764,Washington Wizards,1610612737,Atlanta Hawks,109,101,Washington Wizards,First Round
+2016-17,41600133,2017-04-22T00:00:00,1610612737,Atlanta Hawks,1610612764,Washington Wizards,116,98,Atlanta Hawks,First Round
+2016-17,41600134,2017-04-24T00:00:00,1610612737,Atlanta Hawks,1610612764,Washington Wizards,111,101,Atlanta Hawks,First Round
+2016-17,41600135,2017-04-26T00:00:00,1610612764,Washington Wizards,1610612737,Atlanta Hawks,103,99,Washington Wizards,First Round
+2016-17,41600136,2017-04-28T00:00:00,1610612737,Atlanta Hawks,1610612764,Washington Wizards,99,115,Washington Wizards,First Round
+2016-17,41600141,2017-04-16T00:00:00,1610612744,Golden State Warriors,1610612757,Portland Trail Blazers,121,109,Golden State Warriors,First Round
+2016-17,41600142,2017-04-19T00:00:00,1610612744,Golden State Warriors,1610612757,Portland Trail Blazers,110,81,Golden State Warriors,First Round
+2016-17,41600143,2017-04-22T00:00:00,1610612757,Portland Trail Blazers,1610612744,Golden State Warriors,113,119,Golden State Warriors,First Round
+2016-17,41600144,2017-04-24T00:00:00,1610612757,Portland Trail Blazers,1610612744,Golden State Warriors,103,128,Golden State Warriors,First Round
+2016-17,41600151,2017-04-15T00:00:00,1610612759,San Antonio Spurs,1610612763,Memphis Grizzlies,111,82,San Antonio Spurs,First Round
+2016-17,41600152,2017-04-17T00:00:00,1610612759,San Antonio Spurs,1610612763,Memphis Grizzlies,96,82,San Antonio Spurs,First Round
+2016-17,41600153,2017-04-20T00:00:00,1610612763,Memphis Grizzlies,1610612759,San Antonio Spurs,105,94,Memphis Grizzlies,First Round
+2016-17,41600154,2017-04-22T00:00:00,1610612763,Memphis Grizzlies,1610612759,San Antonio Spurs,110,108,Memphis Grizzlies,First Round
+2016-17,41600155,2017-04-25T00:00:00,1610612759,San Antonio Spurs,1610612763,Memphis Grizzlies,116,103,San Antonio Spurs,First Round
+2016-17,41600156,2017-04-27T00:00:00,1610612763,Memphis Grizzlies,1610612759,San Antonio Spurs,96,103,San Antonio Spurs,First Round
+2016-17,41600161,2017-04-16T00:00:00,1610612745,Houston Rockets,1610612760,Oklahoma City Thunder,118,87,Houston Rockets,First Round
+2016-17,41600162,2017-04-19T00:00:00,1610612745,Houston Rockets,1610612760,Oklahoma City Thunder,115,111,Houston Rockets,First Round
+2016-17,41600163,2017-04-21T00:00:00,1610612760,Oklahoma City Thunder,1610612745,Houston Rockets,115,113,Oklahoma City Thunder,First Round
+2016-17,41600164,2017-04-23T00:00:00,1610612760,Oklahoma City Thunder,1610612745,Houston Rockets,109,113,Houston Rockets,First Round
+2016-17,41600165,2017-04-25T00:00:00,1610612745,Houston Rockets,1610612760,Oklahoma City Thunder,105,99,Houston Rockets,First Round
+2016-17,41600171,2017-04-15T00:00:00,1610612746,LA Clippers,1610612762,Utah Jazz,95,97,Utah Jazz,First Round
+2016-17,41600172,2017-04-18T00:00:00,1610612746,LA Clippers,1610612762,Utah Jazz,99,91,LA Clippers,First Round
+2016-17,41600173,2017-04-21T00:00:00,1610612762,Utah Jazz,1610612746,LA Clippers,106,111,LA Clippers,First Round
+2016-17,41600174,2017-04-23T00:00:00,1610612762,Utah Jazz,1610612746,LA Clippers,105,98,Utah Jazz,First Round
+2016-17,41600175,2017-04-25T00:00:00,1610612746,LA Clippers,1610612762,Utah Jazz,92,96,Utah Jazz,First Round
+2016-17,41600176,2017-04-28T00:00:00,1610612762,Utah Jazz,1610612746,LA Clippers,93,98,LA Clippers,First Round
+2016-17,41600177,2017-04-30T00:00:00,1610612746,LA Clippers,1610612762,Utah Jazz,91,104,Utah Jazz,First Round
+2016-17,41600201,2017-04-30T00:00:00,1610612738,Boston Celtics,1610612764,Washington Wizards,123,111,Boston Celtics,First Round
+2016-17,41600202,2017-05-02T00:00:00,1610612738,Boston Celtics,1610612764,Washington Wizards,129,119,Boston Celtics,First Round
+2016-17,41600203,2017-05-04T00:00:00,1610612764,Washington Wizards,1610612738,Boston Celtics,116,89,Washington Wizards,First Round
+2016-17,41600204,2017-05-07T00:00:00,1610612764,Washington Wizards,1610612738,Boston Celtics,121,102,Washington Wizards,First Round
+2016-17,41600205,2017-05-10T00:00:00,1610612738,Boston Celtics,1610612764,Washington Wizards,123,101,Boston Celtics,First Round
+2016-17,41600206,2017-05-12T00:00:00,1610612764,Washington Wizards,1610612738,Boston Celtics,92,91,Washington Wizards,First Round
+2016-17,41600207,2017-05-15T00:00:00,1610612738,Boston Celtics,1610612764,Washington Wizards,115,105,Boston Celtics,First Round
+2016-17,41600211,2017-05-01T00:00:00,1610612739,Cleveland Cavaliers,1610612761,Toronto Raptors,116,105,Cleveland Cavaliers,First Round
+2016-17,41600212,2017-05-03T00:00:00,1610612739,Cleveland Cavaliers,1610612761,Toronto Raptors,125,103,Cleveland Cavaliers,First Round
+2016-17,41600213,2017-05-05T00:00:00,1610612761,Toronto Raptors,1610612739,Cleveland Cavaliers,94,115,Cleveland Cavaliers,First Round
+2016-17,41600214,2017-05-07T00:00:00,1610612761,Toronto Raptors,1610612739,Cleveland Cavaliers,102,109,Cleveland Cavaliers,First Round
+2016-17,41600221,2017-05-02T00:00:00,1610612744,Golden State Warriors,1610612762,Utah Jazz,106,94,Golden State Warriors,First Round
+2016-17,41600222,2017-05-04T00:00:00,1610612744,Golden State Warriors,1610612762,Utah Jazz,115,104,Golden State Warriors,First Round
+2016-17,41600223,2017-05-06T00:00:00,1610612762,Utah Jazz,1610612744,Golden State Warriors,91,102,Golden State Warriors,First Round
+2016-17,41600224,2017-05-08T00:00:00,1610612762,Utah Jazz,1610612744,Golden State Warriors,95,121,Golden State Warriors,First Round
+2016-17,41600231,2017-05-01T00:00:00,1610612759,San Antonio Spurs,1610612745,Houston Rockets,99,126,Houston Rockets,First Round
+2016-17,41600232,2017-05-03T00:00:00,1610612759,San Antonio Spurs,1610612745,Houston Rockets,121,96,San Antonio Spurs,First Round
+2016-17,41600233,2017-05-05T00:00:00,1610612745,Houston Rockets,1610612759,San Antonio Spurs,92,103,San Antonio Spurs,First Round
+2016-17,41600234,2017-05-07T00:00:00,1610612745,Houston Rockets,1610612759,San Antonio Spurs,125,104,Houston Rockets,First Round
+2016-17,41600235,2017-05-09T00:00:00,1610612759,San Antonio Spurs,1610612745,Houston Rockets,110,107,San Antonio Spurs,First Round
+2016-17,41600236,2017-05-11T00:00:00,1610612745,Houston Rockets,1610612759,San Antonio Spurs,75,114,San Antonio Spurs,First Round
+2016-17,41600301,2017-05-17T00:00:00,1610612738,Boston Celtics,1610612739,Cleveland Cavaliers,104,117,Cleveland Cavaliers,First Round
+2016-17,41600302,2017-05-19T00:00:00,1610612738,Boston Celtics,1610612739,Cleveland Cavaliers,86,130,Cleveland Cavaliers,First Round
+2016-17,41600303,2017-05-21T00:00:00,1610612739,Cleveland Cavaliers,1610612738,Boston Celtics,108,111,Boston Celtics,First Round
+2016-17,41600304,2017-05-23T00:00:00,1610612739,Cleveland Cavaliers,1610612738,Boston Celtics,112,99,Cleveland Cavaliers,First Round
+2016-17,41600305,2017-05-25T00:00:00,1610612738,Boston Celtics,1610612739,Cleveland Cavaliers,102,135,Cleveland Cavaliers,First Round
+2016-17,41600311,2017-05-14T00:00:00,1610612744,Golden State Warriors,1610612759,San Antonio Spurs,113,111,Golden State Warriors,First Round
+2016-17,41600312,2017-05-16T00:00:00,1610612744,Golden State Warriors,1610612759,San Antonio Spurs,136,100,Golden State Warriors,First Round
+2016-17,41600313,2017-05-20T00:00:00,1610612759,San Antonio Spurs,1610612744,Golden State Warriors,108,120,Golden State Warriors,First Round
+2016-17,41600314,2017-05-22T00:00:00,1610612759,San Antonio Spurs,1610612744,Golden State Warriors,115,129,Golden State Warriors,First Round
+2016-17,41600401,2017-06-01T00:00:00,1610612744,Golden State Warriors,1610612739,Cleveland Cavaliers,113,91,Golden State Warriors,First Round
+2016-17,41600402,2017-06-04T00:00:00,1610612744,Golden State Warriors,1610612739,Cleveland Cavaliers,132,113,Golden State Warriors,First Round
+2016-17,41600403,2017-06-07T00:00:00,1610612739,Cleveland Cavaliers,1610612744,Golden State Warriors,113,118,Golden State Warriors,First Round
+2016-17,41600404,2017-06-09T00:00:00,1610612739,Cleveland Cavaliers,1610612744,Golden State Warriors,137,116,Cleveland Cavaliers,First Round
+2016-17,41600405,2017-06-12T00:00:00,1610612744,Golden State Warriors,1610612739,Cleveland Cavaliers,129,120,Golden State Warriors,First Round
+2017-18,41700101,2018-04-14T00:00:00,1610612761,Toronto Raptors,1610612764,Washington Wizards,114,106,Toronto Raptors,First Round
+2017-18,41700102,2018-04-17T00:00:00,1610612761,Toronto Raptors,1610612764,Washington Wizards,130,119,Toronto Raptors,First Round
+2017-18,41700103,2018-04-20T00:00:00,1610612764,Washington Wizards,1610612761,Toronto Raptors,122,103,Washington Wizards,First Round
+2017-18,41700104,2018-04-22T00:00:00,1610612764,Washington Wizards,1610612761,Toronto Raptors,106,98,Washington Wizards,First Round
+2017-18,41700105,2018-04-25T00:00:00,1610612761,Toronto Raptors,1610612764,Washington Wizards,108,98,Toronto Raptors,First Round
+2017-18,41700106,2018-04-27T00:00:00,1610612764,Washington Wizards,1610612761,Toronto Raptors,92,102,Toronto Raptors,First Round
+2017-18,41700111,2018-04-15T00:00:00,1610612738,Boston Celtics,1610612749,Milwaukee Bucks,113,107,Boston Celtics,First Round
+2017-18,41700112,2018-04-17T00:00:00,1610612738,Boston Celtics,1610612749,Milwaukee Bucks,120,106,Boston Celtics,First Round
+2017-18,41700113,2018-04-20T00:00:00,1610612749,Milwaukee Bucks,1610612738,Boston Celtics,116,92,Milwaukee Bucks,First Round
+2017-18,41700114,2018-04-22T00:00:00,1610612749,Milwaukee Bucks,1610612738,Boston Celtics,104,102,Milwaukee Bucks,First Round
+2017-18,41700115,2018-04-24T00:00:00,1610612738,Boston Celtics,1610612749,Milwaukee Bucks,92,87,Boston Celtics,First Round
+2017-18,41700116,2018-04-26T00:00:00,1610612749,Milwaukee Bucks,1610612738,Boston Celtics,97,86,Milwaukee Bucks,First Round
+2017-18,41700117,2018-04-28T00:00:00,1610612738,Boston Celtics,1610612749,Milwaukee Bucks,112,96,Boston Celtics,First Round
+2017-18,41700121,2018-04-14T00:00:00,1610612755,Philadelphia 76ers,1610612748,Miami Heat,130,103,Philadelphia 76ers,First Round
+2017-18,41700122,2018-04-16T00:00:00,1610612755,Philadelphia 76ers,1610612748,Miami Heat,103,113,Miami Heat,First Round
+2017-18,41700123,2018-04-19T00:00:00,1610612748,Miami Heat,1610612755,Philadelphia 76ers,108,128,Philadelphia 76ers,First Round
+2017-18,41700124,2018-04-21T00:00:00,1610612748,Miami Heat,1610612755,Philadelphia 76ers,102,106,Philadelphia 76ers,First Round
+2017-18,41700125,2018-04-24T00:00:00,1610612755,Philadelphia 76ers,1610612748,Miami Heat,104,91,Philadelphia 76ers,First Round
+2017-18,41700131,2018-04-15T00:00:00,1610612739,Cleveland Cavaliers,1610612754,Indiana Pacers,80,98,Indiana Pacers,First Round
+2017-18,41700132,2018-04-18T00:00:00,1610612739,Cleveland Cavaliers,1610612754,Indiana Pacers,100,97,Cleveland Cavaliers,First Round
+2017-18,41700133,2018-04-20T00:00:00,1610612754,Indiana Pacers,1610612739,Cleveland Cavaliers,92,90,Indiana Pacers,First Round
+2017-18,41700134,2018-04-22T00:00:00,1610612754,Indiana Pacers,1610612739,Cleveland Cavaliers,100,104,Cleveland Cavaliers,First Round
+2017-18,41700135,2018-04-25T00:00:00,1610612739,Cleveland Cavaliers,1610612754,Indiana Pacers,98,95,Cleveland Cavaliers,First Round
+2017-18,41700136,2018-04-27T00:00:00,1610612754,Indiana Pacers,1610612739,Cleveland Cavaliers,121,87,Indiana Pacers,First Round
+2017-18,41700137,2018-04-29T00:00:00,1610612739,Cleveland Cavaliers,1610612754,Indiana Pacers,105,101,Cleveland Cavaliers,First Round
+2017-18,41700141,2018-04-15T00:00:00,1610612745,Houston Rockets,1610612750,Minnesota Timberwolves,104,101,Houston Rockets,First Round
+2017-18,41700142,2018-04-18T00:00:00,1610612745,Houston Rockets,1610612750,Minnesota Timberwolves,102,82,Houston Rockets,First Round
+2017-18,41700143,2018-04-21T00:00:00,1610612750,Minnesota Timberwolves,1610612745,Houston Rockets,121,105,Minnesota Timberwolves,First Round
+2017-18,41700144,2018-04-23T00:00:00,1610612750,Minnesota Timberwolves,1610612745,Houston Rockets,100,119,Houston Rockets,First Round
+2017-18,41700145,2018-04-25T00:00:00,1610612745,Houston Rockets,1610612750,Minnesota Timberwolves,122,104,Houston Rockets,First Round
+2017-18,41700151,2018-04-14T00:00:00,1610612744,Golden State Warriors,1610612759,San Antonio Spurs,113,92,Golden State Warriors,First Round
+2017-18,41700152,2018-04-16T00:00:00,1610612744,Golden State Warriors,1610612759,San Antonio Spurs,116,101,Golden State Warriors,First Round
+2017-18,41700153,2018-04-19T00:00:00,1610612759,San Antonio Spurs,1610612744,Golden State Warriors,97,110,Golden State Warriors,First Round
+2017-18,41700154,2018-04-22T00:00:00,1610612759,San Antonio Spurs,1610612744,Golden State Warriors,103,90,San Antonio Spurs,First Round
+2017-18,41700155,2018-04-24T00:00:00,1610612744,Golden State Warriors,1610612759,San Antonio Spurs,99,91,Golden State Warriors,First Round
+2017-18,41700161,2018-04-14T00:00:00,1610612757,Portland Trail Blazers,1610612740,New Orleans Pelicans,95,97,New Orleans Pelicans,First Round
+2017-18,41700162,2018-04-17T00:00:00,1610612757,Portland Trail Blazers,1610612740,New Orleans Pelicans,102,111,New Orleans Pelicans,First Round
+2017-18,41700163,2018-04-19T00:00:00,1610612740,New Orleans Pelicans,1610612757,Portland Trail Blazers,119,102,New Orleans Pelicans,First Round
+2017-18,41700164,2018-04-21T00:00:00,1610612740,New Orleans Pelicans,1610612757,Portland Trail Blazers,131,123,New Orleans Pelicans,First Round
+2017-18,41700171,2018-04-15T00:00:00,1610612760,Oklahoma City Thunder,1610612762,Utah Jazz,116,108,Oklahoma City Thunder,First Round
+2017-18,41700172,2018-04-18T00:00:00,1610612760,Oklahoma City Thunder,1610612762,Utah Jazz,95,102,Utah Jazz,First Round
+2017-18,41700173,2018-04-21T00:00:00,1610612762,Utah Jazz,1610612760,Oklahoma City Thunder,115,102,Utah Jazz,First Round
+2017-18,41700174,2018-04-23T00:00:00,1610612762,Utah Jazz,1610612760,Oklahoma City Thunder,113,96,Utah Jazz,First Round
+2017-18,41700175,2018-04-25T00:00:00,1610612760,Oklahoma City Thunder,1610612762,Utah Jazz,107,99,Oklahoma City Thunder,First Round
+2017-18,41700176,2018-04-27T00:00:00,1610612762,Utah Jazz,1610612760,Oklahoma City Thunder,96,91,Utah Jazz,First Round
+2017-18,41700201,2018-05-01T00:00:00,1610612761,Toronto Raptors,1610612739,Cleveland Cavaliers,112,113,Cleveland Cavaliers,First Round
+2017-18,41700202,2018-05-03T00:00:00,1610612761,Toronto Raptors,1610612739,Cleveland Cavaliers,110,128,Cleveland Cavaliers,First Round
+2017-18,41700203,2018-05-05T00:00:00,1610612739,Cleveland Cavaliers,1610612761,Toronto Raptors,105,103,Cleveland Cavaliers,First Round
+2017-18,41700204,2018-05-07T00:00:00,1610612739,Cleveland Cavaliers,1610612761,Toronto Raptors,128,93,Cleveland Cavaliers,First Round
+2017-18,41700211,2018-04-30T00:00:00,1610612738,Boston Celtics,1610612755,Philadelphia 76ers,117,101,Boston Celtics,First Round
+2017-18,41700212,2018-05-03T00:00:00,1610612738,Boston Celtics,1610612755,Philadelphia 76ers,108,103,Boston Celtics,First Round
+2017-18,41700213,2018-05-05T00:00:00,1610612755,Philadelphia 76ers,1610612738,Boston Celtics,98,101,Boston Celtics,First Round
+2017-18,41700214,2018-05-07T00:00:00,1610612755,Philadelphia 76ers,1610612738,Boston Celtics,103,92,Philadelphia 76ers,First Round
+2017-18,41700215,2018-05-09T00:00:00,1610612738,Boston Celtics,1610612755,Philadelphia 76ers,114,112,Boston Celtics,First Round
+2017-18,41700221,2018-04-29T00:00:00,1610612745,Houston Rockets,1610612762,Utah Jazz,110,96,Houston Rockets,First Round
+2017-18,41700222,2018-05-02T00:00:00,1610612745,Houston Rockets,1610612762,Utah Jazz,108,116,Utah Jazz,First Round
+2017-18,41700223,2018-05-04T00:00:00,1610612762,Utah Jazz,1610612745,Houston Rockets,92,113,Houston Rockets,First Round
+2017-18,41700224,2018-05-06T00:00:00,1610612762,Utah Jazz,1610612745,Houston Rockets,87,100,Houston Rockets,First Round
+2017-18,41700225,2018-05-08T00:00:00,1610612745,Houston Rockets,1610612762,Utah Jazz,112,102,Houston Rockets,First Round
+2017-18,41700231,2018-04-28T00:00:00,1610612744,Golden State Warriors,1610612740,New Orleans Pelicans,123,101,Golden State Warriors,First Round
+2017-18,41700232,2018-05-01T00:00:00,1610612744,Golden State Warriors,1610612740,New Orleans Pelicans,121,116,Golden State Warriors,First Round
+2017-18,41700233,2018-05-04T00:00:00,1610612740,New Orleans Pelicans,1610612744,Golden State Warriors,119,100,New Orleans Pelicans,First Round
+2017-18,41700234,2018-05-06T00:00:00,1610612740,New Orleans Pelicans,1610612744,Golden State Warriors,92,118,Golden State Warriors,First Round
+2017-18,41700235,2018-05-08T00:00:00,1610612744,Golden State Warriors,1610612740,New Orleans Pelicans,113,104,Golden State Warriors,First Round
+2017-18,41700301,2018-05-13T00:00:00,1610612738,Boston Celtics,1610612739,Cleveland Cavaliers,108,83,Boston Celtics,First Round
+2017-18,41700302,2018-05-15T00:00:00,1610612738,Boston Celtics,1610612739,Cleveland Cavaliers,107,94,Boston Celtics,First Round
+2017-18,41700303,2018-05-19T00:00:00,1610612739,Cleveland Cavaliers,1610612738,Boston Celtics,116,86,Cleveland Cavaliers,First Round
+2017-18,41700304,2018-05-21T00:00:00,1610612739,Cleveland Cavaliers,1610612738,Boston Celtics,111,102,Cleveland Cavaliers,First Round
+2017-18,41700305,2018-05-23T00:00:00,1610612738,Boston Celtics,1610612739,Cleveland Cavaliers,96,83,Boston Celtics,First Round
+2017-18,41700306,2018-05-25T00:00:00,1610612739,Cleveland Cavaliers,1610612738,Boston Celtics,109,99,Cleveland Cavaliers,First Round
+2017-18,41700307,2018-05-27T00:00:00,1610612738,Boston Celtics,1610612739,Cleveland Cavaliers,79,87,Cleveland Cavaliers,First Round
+2017-18,41700311,2018-05-14T00:00:00,1610612745,Houston Rockets,1610612744,Golden State Warriors,106,119,Golden State Warriors,First Round
+2017-18,41700312,2018-05-16T00:00:00,1610612745,Houston Rockets,1610612744,Golden State Warriors,127,105,Houston Rockets,First Round
+2017-18,41700313,2018-05-20T00:00:00,1610612744,Golden State Warriors,1610612745,Houston Rockets,126,85,Golden State Warriors,First Round
+2017-18,41700314,2018-05-22T00:00:00,1610612744,Golden State Warriors,1610612745,Houston Rockets,92,95,Houston Rockets,First Round
+2017-18,41700315,2018-05-24T00:00:00,1610612745,Houston Rockets,1610612744,Golden State Warriors,98,94,Houston Rockets,First Round
+2017-18,41700316,2018-05-26T00:00:00,1610612744,Golden State Warriors,1610612745,Houston Rockets,115,86,Golden State Warriors,First Round
+2017-18,41700317,2018-05-28T00:00:00,1610612745,Houston Rockets,1610612744,Golden State Warriors,92,101,Golden State Warriors,First Round
+2017-18,41700401,2018-05-31T00:00:00,1610612744,Golden State Warriors,1610612739,Cleveland Cavaliers,124,114,Golden State Warriors,First Round
+2017-18,41700402,2018-06-03T00:00:00,1610612744,Golden State Warriors,1610612739,Cleveland Cavaliers,122,103,Golden State Warriors,First Round
+2017-18,41700403,2018-06-06T00:00:00,1610612739,Cleveland Cavaliers,1610612744,Golden State Warriors,102,110,Golden State Warriors,First Round
+2017-18,41700404,2018-06-08T00:00:00,1610612739,Cleveland Cavaliers,1610612744,Golden State Warriors,85,108,Golden State Warriors,First Round
+2018-19,41800101,2019-04-14T00:00:00,1610612749,Milwaukee Bucks,1610612765,Detroit Pistons,121,86,Milwaukee Bucks,First Round
+2018-19,41800102,2019-04-17T00:00:00,1610612749,Milwaukee Bucks,1610612765,Detroit Pistons,120,99,Milwaukee Bucks,First Round
+2018-19,41800103,2019-04-20T00:00:00,1610612765,Detroit Pistons,1610612749,Milwaukee Bucks,103,119,Milwaukee Bucks,First Round
+2018-19,41800104,2019-04-22T00:00:00,1610612765,Detroit Pistons,1610612749,Milwaukee Bucks,104,127,Milwaukee Bucks,First Round
+2018-19,41800111,2019-04-13T00:00:00,1610612761,Toronto Raptors,1610612753,Orlando Magic,101,104,Orlando Magic,First Round
+2018-19,41800112,2019-04-16T00:00:00,1610612761,Toronto Raptors,1610612753,Orlando Magic,111,82,Toronto Raptors,First Round
+2018-19,41800113,2019-04-19T00:00:00,1610612753,Orlando Magic,1610612761,Toronto Raptors,93,98,Toronto Raptors,First Round
+2018-19,41800114,2019-04-21T00:00:00,1610612753,Orlando Magic,1610612761,Toronto Raptors,85,107,Toronto Raptors,First Round
+2018-19,41800115,2019-04-23T00:00:00,1610612761,Toronto Raptors,1610612753,Orlando Magic,115,96,Toronto Raptors,First Round
+2018-19,41800121,2019-04-13T00:00:00,1610612755,Philadelphia 76ers,1610612751,Brooklyn Nets,102,111,Brooklyn Nets,First Round
+2018-19,41800122,2019-04-15T00:00:00,1610612755,Philadelphia 76ers,1610612751,Brooklyn Nets,145,123,Philadelphia 76ers,First Round
+2018-19,41800123,2019-04-18T00:00:00,1610612751,Brooklyn Nets,1610612755,Philadelphia 76ers,115,131,Philadelphia 76ers,First Round
+2018-19,41800124,2019-04-20T00:00:00,1610612751,Brooklyn Nets,1610612755,Philadelphia 76ers,108,112,Philadelphia 76ers,First Round
+2018-19,41800125,2019-04-23T00:00:00,1610612755,Philadelphia 76ers,1610612751,Brooklyn Nets,122,100,Philadelphia 76ers,First Round
+2018-19,41800131,2019-04-14T00:00:00,1610612738,Boston Celtics,1610612754,Indiana Pacers,84,74,Boston Celtics,First Round
+2018-19,41800132,2019-04-17T00:00:00,1610612738,Boston Celtics,1610612754,Indiana Pacers,99,91,Boston Celtics,First Round
+2018-19,41800133,2019-04-19T00:00:00,1610612754,Indiana Pacers,1610612738,Boston Celtics,96,104,Boston Celtics,First Round
+2018-19,41800134,2019-04-21T00:00:00,1610612754,Indiana Pacers,1610612738,Boston Celtics,106,110,Boston Celtics,First Round
+2018-19,41800141,2019-04-13T00:00:00,1610612744,Golden State Warriors,1610612746,LA Clippers,121,104,Golden State Warriors,First Round
+2018-19,41800142,2019-04-15T00:00:00,1610612744,Golden State Warriors,1610612746,LA Clippers,131,135,LA Clippers,First Round
+2018-19,41800143,2019-04-18T00:00:00,1610612746,LA Clippers,1610612744,Golden State Warriors,105,132,Golden State Warriors,First Round
+2018-19,41800144,2019-04-21T00:00:00,1610612746,LA Clippers,1610612744,Golden State Warriors,105,113,Golden State Warriors,First Round
+2018-19,41800145,2019-04-24T00:00:00,1610612744,Golden State Warriors,1610612746,LA Clippers,121,129,LA Clippers,First Round
+2018-19,41800146,2019-04-26T00:00:00,1610612746,LA Clippers,1610612744,Golden State Warriors,110,129,Golden State Warriors,First Round
+2018-19,41800151,2019-04-13T00:00:00,1610612743,Denver Nuggets,1610612759,San Antonio Spurs,96,101,San Antonio Spurs,First Round
+2018-19,41800152,2019-04-16T00:00:00,1610612743,Denver Nuggets,1610612759,San Antonio Spurs,114,105,Denver Nuggets,First Round
+2018-19,41800153,2019-04-18T00:00:00,1610612759,San Antonio Spurs,1610612743,Denver Nuggets,118,108,San Antonio Spurs,First Round
+2018-19,41800154,2019-04-20T00:00:00,1610612759,San Antonio Spurs,1610612743,Denver Nuggets,103,117,Denver Nuggets,First Round
+2018-19,41800155,2019-04-23T00:00:00,1610612743,Denver Nuggets,1610612759,San Antonio Spurs,108,90,Denver Nuggets,First Round
+2018-19,41800156,2019-04-25T00:00:00,1610612759,San Antonio Spurs,1610612743,Denver Nuggets,120,103,San Antonio Spurs,First Round
+2018-19,41800157,2019-04-27T00:00:00,1610612743,Denver Nuggets,1610612759,San Antonio Spurs,90,86,Denver Nuggets,First Round
+2018-19,41800161,2019-04-14T00:00:00,1610612757,Portland Trail Blazers,1610612760,Oklahoma City Thunder,104,99,Portland Trail Blazers,First Round
+2018-19,41800162,2019-04-16T00:00:00,1610612757,Portland Trail Blazers,1610612760,Oklahoma City Thunder,114,94,Portland Trail Blazers,First Round
+2018-19,41800163,2019-04-19T00:00:00,1610612760,Oklahoma City Thunder,1610612757,Portland Trail Blazers,120,108,Oklahoma City Thunder,First Round
+2018-19,41800164,2019-04-21T00:00:00,1610612760,Oklahoma City Thunder,1610612757,Portland Trail Blazers,98,111,Portland Trail Blazers,First Round
+2018-19,41800165,2019-04-23T00:00:00,1610612757,Portland Trail Blazers,1610612760,Oklahoma City Thunder,118,115,Portland Trail Blazers,First Round
+2018-19,41800171,2019-04-14T00:00:00,1610612745,Houston Rockets,1610612762,Utah Jazz,122,90,Houston Rockets,First Round
+2018-19,41800172,2019-04-17T00:00:00,1610612745,Houston Rockets,1610612762,Utah Jazz,118,98,Houston Rockets,First Round
+2018-19,41800173,2019-04-20T00:00:00,1610612762,Utah Jazz,1610612745,Houston Rockets,101,104,Houston Rockets,First Round
+2018-19,41800174,2019-04-22T00:00:00,1610612762,Utah Jazz,1610612745,Houston Rockets,107,91,Utah Jazz,First Round
+2018-19,41800175,2019-04-24T00:00:00,1610612745,Houston Rockets,1610612762,Utah Jazz,100,93,Houston Rockets,First Round
+2018-19,41800201,2019-04-28T00:00:00,1610612749,Milwaukee Bucks,1610612738,Boston Celtics,90,112,Boston Celtics,First Round
+2018-19,41800202,2019-04-30T00:00:00,1610612749,Milwaukee Bucks,1610612738,Boston Celtics,123,102,Milwaukee Bucks,First Round
+2018-19,41800203,2019-05-03T00:00:00,1610612738,Boston Celtics,1610612749,Milwaukee Bucks,116,123,Milwaukee Bucks,First Round
+2018-19,41800204,2019-05-06T00:00:00,1610612738,Boston Celtics,1610612749,Milwaukee Bucks,101,113,Milwaukee Bucks,First Round
+2018-19,41800205,2019-05-08T00:00:00,1610612749,Milwaukee Bucks,1610612738,Boston Celtics,116,91,Milwaukee Bucks,First Round
+2018-19,41800211,2019-04-27T00:00:00,1610612761,Toronto Raptors,1610612755,Philadelphia 76ers,108,95,Toronto Raptors,First Round
+2018-19,41800212,2019-04-29T00:00:00,1610612761,Toronto Raptors,1610612755,Philadelphia 76ers,89,94,Philadelphia 76ers,First Round
+2018-19,41800213,2019-05-02T00:00:00,1610612755,Philadelphia 76ers,1610612761,Toronto Raptors,116,95,Philadelphia 76ers,First Round
+2018-19,41800214,2019-05-05T00:00:00,1610612755,Philadelphia 76ers,1610612761,Toronto Raptors,96,101,Toronto Raptors,First Round
+2018-19,41800215,2019-05-07T00:00:00,1610612761,Toronto Raptors,1610612755,Philadelphia 76ers,125,89,Toronto Raptors,First Round
+2018-19,41800216,2019-05-09T00:00:00,1610612755,Philadelphia 76ers,1610612761,Toronto Raptors,112,101,Philadelphia 76ers,First Round
+2018-19,41800217,2019-05-12T00:00:00,1610612761,Toronto Raptors,1610612755,Philadelphia 76ers,92,90,Toronto Raptors,First Round
+2018-19,41800221,2019-04-28T00:00:00,1610612744,Golden State Warriors,1610612745,Houston Rockets,104,100,Golden State Warriors,First Round
+2018-19,41800222,2019-04-30T00:00:00,1610612744,Golden State Warriors,1610612745,Houston Rockets,115,109,Golden State Warriors,First Round
+2018-19,41800223,2019-05-04T00:00:00,1610612745,Houston Rockets,1610612744,Golden State Warriors,126,121,Houston Rockets,First Round
+2018-19,41800224,2019-05-06T00:00:00,1610612745,Houston Rockets,1610612744,Golden State Warriors,112,108,Houston Rockets,First Round
+2018-19,41800225,2019-05-08T00:00:00,1610612744,Golden State Warriors,1610612745,Houston Rockets,104,99,Golden State Warriors,First Round
+2018-19,41800226,2019-05-10T00:00:00,1610612745,Houston Rockets,1610612744,Golden State Warriors,113,118,Golden State Warriors,First Round
+2018-19,41800231,2019-04-29T00:00:00,1610612743,Denver Nuggets,1610612757,Portland Trail Blazers,121,113,Denver Nuggets,First Round
+2018-19,41800232,2019-05-01T00:00:00,1610612743,Denver Nuggets,1610612757,Portland Trail Blazers,90,97,Portland Trail Blazers,First Round
+2018-19,41800233,2019-05-03T00:00:00,1610612757,Portland Trail Blazers,1610612743,Denver Nuggets,140,137,Portland Trail Blazers,First Round
+2018-19,41800234,2019-05-05T00:00:00,1610612757,Portland Trail Blazers,1610612743,Denver Nuggets,112,116,Denver Nuggets,First Round
+2018-19,41800235,2019-05-07T00:00:00,1610612743,Denver Nuggets,1610612757,Portland Trail Blazers,124,98,Denver Nuggets,First Round
+2018-19,41800236,2019-05-09T00:00:00,1610612757,Portland Trail Blazers,1610612743,Denver Nuggets,119,108,Portland Trail Blazers,First Round
+2018-19,41800237,2019-05-12T00:00:00,1610612743,Denver Nuggets,1610612757,Portland Trail Blazers,96,100,Portland Trail Blazers,First Round
+2018-19,41800301,2019-05-15T00:00:00,1610612749,Milwaukee Bucks,1610612761,Toronto Raptors,108,100,Milwaukee Bucks,First Round
+2018-19,41800302,2019-05-17T00:00:00,1610612749,Milwaukee Bucks,1610612761,Toronto Raptors,125,103,Milwaukee Bucks,First Round
+2018-19,41800303,2019-05-19T00:00:00,1610612761,Toronto Raptors,1610612749,Milwaukee Bucks,118,112,Toronto Raptors,First Round
+2018-19,41800304,2019-05-21T00:00:00,1610612761,Toronto Raptors,1610612749,Milwaukee Bucks,120,102,Toronto Raptors,First Round
+2018-19,41800305,2019-05-23T00:00:00,1610612749,Milwaukee Bucks,1610612761,Toronto Raptors,99,105,Toronto Raptors,First Round
+2018-19,41800306,2019-05-25T00:00:00,1610612761,Toronto Raptors,1610612749,Milwaukee Bucks,100,94,Toronto Raptors,First Round
+2018-19,41800311,2019-05-14T00:00:00,1610612744,Golden State Warriors,1610612757,Portland Trail Blazers,116,94,Golden State Warriors,First Round
+2018-19,41800312,2019-05-16T00:00:00,1610612744,Golden State Warriors,1610612757,Portland Trail Blazers,114,111,Golden State Warriors,First Round
+2018-19,41800313,2019-05-18T00:00:00,1610612757,Portland Trail Blazers,1610612744,Golden State Warriors,99,110,Golden State Warriors,First Round
+2018-19,41800314,2019-05-20T00:00:00,1610612757,Portland Trail Blazers,1610612744,Golden State Warriors,117,119,Golden State Warriors,First Round
+2018-19,41800401,2019-05-30T00:00:00,1610612761,Toronto Raptors,1610612744,Golden State Warriors,118,109,Toronto Raptors,First Round
+2018-19,41800402,2019-06-02T00:00:00,1610612761,Toronto Raptors,1610612744,Golden State Warriors,104,109,Golden State Warriors,First Round
+2018-19,41800403,2019-06-05T00:00:00,1610612744,Golden State Warriors,1610612761,Toronto Raptors,109,123,Toronto Raptors,First Round
+2018-19,41800404,2019-06-07T00:00:00,1610612744,Golden State Warriors,1610612761,Toronto Raptors,92,105,Toronto Raptors,First Round
+2018-19,41800405,2019-06-10T00:00:00,1610612761,Toronto Raptors,1610612744,Golden State Warriors,105,106,Golden State Warriors,First Round
+2018-19,41800406,2019-06-13T00:00:00,1610612744,Golden State Warriors,1610612761,Toronto Raptors,110,114,Toronto Raptors,First Round
+2019-20,41900101,2020-08-18T00:00:00,1610612749,Milwaukee Bucks,1610612753,Orlando Magic,110,122,Orlando Magic,First Round
+2019-20,41900102,2020-08-20T00:00:00,1610612749,Milwaukee Bucks,1610612753,Orlando Magic,111,96,Milwaukee Bucks,First Round
+2019-20,41900103,2020-08-22T00:00:00,1610612753,Orlando Magic,1610612749,Milwaukee Bucks,107,121,Milwaukee Bucks,First Round
+2019-20,41900104,2020-08-24T00:00:00,1610612753,Orlando Magic,1610612749,Milwaukee Bucks,106,121,Milwaukee Bucks,First Round
+2019-20,41900105,2020-08-29T00:00:00,1610612749,Milwaukee Bucks,1610612753,Orlando Magic,118,104,Milwaukee Bucks,First Round
+2019-20,41900111,2020-08-17T00:00:00,1610612761,Toronto Raptors,1610612751,Brooklyn Nets,134,110,Toronto Raptors,First Round
+2019-20,41900112,2020-08-19T00:00:00,1610612761,Toronto Raptors,1610612751,Brooklyn Nets,104,99,Toronto Raptors,First Round
+2019-20,41900113,2020-08-21T00:00:00,1610612751,Brooklyn Nets,1610612761,Toronto Raptors,92,117,Toronto Raptors,First Round
+2019-20,41900114,2020-08-23T00:00:00,1610612751,Brooklyn Nets,1610612761,Toronto Raptors,122,150,Toronto Raptors,First Round
+2019-20,41900121,2020-08-17T00:00:00,1610612738,Boston Celtics,1610612755,Philadelphia 76ers,109,101,Boston Celtics,First Round
+2019-20,41900122,2020-08-19T00:00:00,1610612738,Boston Celtics,1610612755,Philadelphia 76ers,128,101,Boston Celtics,First Round
+2019-20,41900123,2020-08-21T00:00:00,1610612755,Philadelphia 76ers,1610612738,Boston Celtics,94,102,Boston Celtics,First Round
+2019-20,41900124,2020-08-23T00:00:00,1610612755,Philadelphia 76ers,1610612738,Boston Celtics,106,110,Boston Celtics,First Round
+2019-20,41900131,2020-08-18T00:00:00,1610612754,Indiana Pacers,1610612748,Miami Heat,101,113,Miami Heat,First Round
+2019-20,41900132,2020-08-20T00:00:00,1610612754,Indiana Pacers,1610612748,Miami Heat,100,109,Miami Heat,First Round
+2019-20,41900133,2020-08-22T00:00:00,1610612748,Miami Heat,1610612754,Indiana Pacers,124,115,Miami Heat,First Round
+2019-20,41900134,2020-08-24T00:00:00,1610612748,Miami Heat,1610612754,Indiana Pacers,99,87,Miami Heat,First Round
+2019-20,41900141,2020-08-18T00:00:00,1610612747,Los Angeles Lakers,1610612757,Portland Trail Blazers,93,100,Portland Trail Blazers,First Round
+2019-20,41900142,2020-08-20T00:00:00,1610612747,Los Angeles Lakers,1610612757,Portland Trail Blazers,111,88,Los Angeles Lakers,First Round
+2019-20,41900143,2020-08-22T00:00:00,1610612757,Portland Trail Blazers,1610612747,Los Angeles Lakers,108,116,Los Angeles Lakers,First Round
+2019-20,41900144,2020-08-24T00:00:00,1610612757,Portland Trail Blazers,1610612747,Los Angeles Lakers,115,135,Los Angeles Lakers,First Round
+2019-20,41900145,2020-08-29T00:00:00,1610612747,Los Angeles Lakers,1610612757,Portland Trail Blazers,131,122,Los Angeles Lakers,First Round
+2019-20,41900151,2020-08-17T00:00:00,1610612746,LA Clippers,1610612742,Dallas Mavericks,118,110,LA Clippers,First Round
+2019-20,41900152,2020-08-19T00:00:00,1610612746,LA Clippers,1610612742,Dallas Mavericks,114,127,Dallas Mavericks,First Round
+2019-20,41900153,2020-08-21T00:00:00,1610612742,Dallas Mavericks,1610612746,LA Clippers,122,130,LA Clippers,First Round
+2019-20,41900154,2020-08-23T00:00:00,1610612742,Dallas Mavericks,1610612746,LA Clippers,135,133,Dallas Mavericks,First Round
+2019-20,41900155,2020-08-25T00:00:00,1610612746,LA Clippers,1610612742,Dallas Mavericks,154,111,LA Clippers,First Round
+2019-20,41900156,2020-08-30T00:00:00,1610612742,Dallas Mavericks,1610612746,LA Clippers,97,111,LA Clippers,First Round
+2019-20,41900161,2020-08-17T00:00:00,1610612743,Denver Nuggets,1610612762,Utah Jazz,135,125,Denver Nuggets,First Round
+2019-20,41900162,2020-08-19T00:00:00,1610612743,Denver Nuggets,1610612762,Utah Jazz,105,124,Utah Jazz,First Round
+2019-20,41900163,2020-08-21T00:00:00,1610612762,Utah Jazz,1610612743,Denver Nuggets,124,87,Utah Jazz,First Round
+2019-20,41900164,2020-08-23T00:00:00,1610612762,Utah Jazz,1610612743,Denver Nuggets,129,127,Utah Jazz,First Round
+2019-20,41900165,2020-08-25T00:00:00,1610612743,Denver Nuggets,1610612762,Utah Jazz,117,107,Denver Nuggets,First Round
+2019-20,41900166,2020-08-30T00:00:00,1610612762,Utah Jazz,1610612743,Denver Nuggets,107,119,Denver Nuggets,First Round
+2019-20,41900167,2020-09-01T00:00:00,1610612743,Denver Nuggets,1610612762,Utah Jazz,80,78,Denver Nuggets,First Round
+2019-20,41900171,2020-08-18T00:00:00,1610612745,Houston Rockets,1610612760,Oklahoma City Thunder,123,108,Houston Rockets,First Round
+2019-20,41900172,2020-08-20T00:00:00,1610612745,Houston Rockets,1610612760,Oklahoma City Thunder,111,98,Houston Rockets,First Round
+2019-20,41900173,2020-08-22T00:00:00,1610612760,Oklahoma City Thunder,1610612745,Houston Rockets,119,107,Oklahoma City Thunder,First Round
+2019-20,41900174,2020-08-24T00:00:00,1610612760,Oklahoma City Thunder,1610612745,Houston Rockets,117,114,Oklahoma City Thunder,First Round
+2019-20,41900175,2020-08-29T00:00:00,1610612745,Houston Rockets,1610612760,Oklahoma City Thunder,114,80,Houston Rockets,First Round
+2019-20,41900176,2020-08-31T00:00:00,1610612760,Oklahoma City Thunder,1610612745,Houston Rockets,104,100,Oklahoma City Thunder,First Round
+2019-20,41900177,2020-09-02T00:00:00,1610612745,Houston Rockets,1610612760,Oklahoma City Thunder,104,102,Houston Rockets,First Round
+2019-20,41900201,2020-08-31T00:00:00,1610612749,Milwaukee Bucks,1610612748,Miami Heat,104,115,Miami Heat,First Round
+2019-20,41900202,2020-09-02T00:00:00,1610612749,Milwaukee Bucks,1610612748,Miami Heat,114,116,Miami Heat,First Round
+2019-20,41900203,2020-09-04T00:00:00,1610612748,Miami Heat,1610612749,Milwaukee Bucks,115,100,Miami Heat,First Round
+2019-20,41900204,2020-09-06T00:00:00,1610612748,Miami Heat,1610612749,Milwaukee Bucks,115,118,Milwaukee Bucks,First Round
+2019-20,41900205,2020-09-08T00:00:00,1610612749,Milwaukee Bucks,1610612748,Miami Heat,94,103,Miami Heat,First Round
+2019-20,41900211,2020-08-30T00:00:00,1610612761,Toronto Raptors,1610612738,Boston Celtics,94,112,Boston Celtics,First Round
+2019-20,41900212,2020-09-01T00:00:00,1610612761,Toronto Raptors,1610612738,Boston Celtics,99,102,Boston Celtics,First Round
+2019-20,41900213,2020-09-03T00:00:00,1610612738,Boston Celtics,1610612761,Toronto Raptors,103,104,Toronto Raptors,First Round
+2019-20,41900214,2020-09-05T00:00:00,1610612738,Boston Celtics,1610612761,Toronto Raptors,93,100,Toronto Raptors,First Round
+2019-20,41900215,2020-09-07T00:00:00,1610612761,Toronto Raptors,1610612738,Boston Celtics,89,111,Boston Celtics,First Round
+2019-20,41900216,2020-09-09T00:00:00,1610612738,Boston Celtics,1610612761,Toronto Raptors,122,125,Toronto Raptors,First Round
+2019-20,41900217,2020-09-11T00:00:00,1610612761,Toronto Raptors,1610612738,Boston Celtics,87,92,Boston Celtics,First Round
+2019-20,41900221,2020-09-04T00:00:00,1610612747,Los Angeles Lakers,1610612745,Houston Rockets,97,112,Houston Rockets,First Round
+2019-20,41900222,2020-09-06T00:00:00,1610612747,Los Angeles Lakers,1610612745,Houston Rockets,117,109,Los Angeles Lakers,First Round
+2019-20,41900223,2020-09-08T00:00:00,1610612745,Houston Rockets,1610612747,Los Angeles Lakers,102,112,Los Angeles Lakers,First Round
+2019-20,41900224,2020-09-10T00:00:00,1610612745,Houston Rockets,1610612747,Los Angeles Lakers,100,110,Los Angeles Lakers,First Round
+2019-20,41900225,2020-09-12T00:00:00,1610612747,Los Angeles Lakers,1610612745,Houston Rockets,119,96,Los Angeles Lakers,First Round
+2019-20,41900231,2020-09-03T00:00:00,1610612746,LA Clippers,1610612743,Denver Nuggets,120,97,LA Clippers,First Round
+2019-20,41900232,2020-09-05T00:00:00,1610612746,LA Clippers,1610612743,Denver Nuggets,101,110,Denver Nuggets,First Round
+2019-20,41900233,2020-09-07T00:00:00,1610612743,Denver Nuggets,1610612746,LA Clippers,107,113,LA Clippers,First Round
+2019-20,41900234,2020-09-09T00:00:00,1610612743,Denver Nuggets,1610612746,LA Clippers,85,96,LA Clippers,First Round
+2019-20,41900235,2020-09-11T00:00:00,1610612746,LA Clippers,1610612743,Denver Nuggets,105,111,Denver Nuggets,First Round
+2019-20,41900236,2020-09-13T00:00:00,1610612743,Denver Nuggets,1610612746,LA Clippers,111,98,Denver Nuggets,First Round
+2019-20,41900237,2020-09-15T00:00:00,1610612746,LA Clippers,1610612743,Denver Nuggets,89,104,Denver Nuggets,First Round
+2019-20,41900301,2020-09-15T00:00:00,1610612738,Boston Celtics,1610612748,Miami Heat,114,117,Miami Heat,First Round
+2019-20,41900302,2020-09-17T00:00:00,1610612738,Boston Celtics,1610612748,Miami Heat,101,106,Miami Heat,First Round
+2019-20,41900303,2020-09-19T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,106,117,Boston Celtics,First Round
+2019-20,41900304,2020-09-23T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,112,109,Miami Heat,First Round
+2019-20,41900305,2020-09-25T00:00:00,1610612738,Boston Celtics,1610612748,Miami Heat,121,108,Boston Celtics,First Round
+2019-20,41900306,2020-09-27T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,125,113,Miami Heat,First Round
+2019-20,41900311,2020-09-18T00:00:00,1610612747,Los Angeles Lakers,1610612743,Denver Nuggets,126,114,Los Angeles Lakers,First Round
+2019-20,41900312,2020-09-20T00:00:00,1610612747,Los Angeles Lakers,1610612743,Denver Nuggets,105,103,Los Angeles Lakers,First Round
+2019-20,41900313,2020-09-22T00:00:00,1610612743,Denver Nuggets,1610612747,Los Angeles Lakers,114,106,Denver Nuggets,First Round
+2019-20,41900314,2020-09-24T00:00:00,1610612743,Denver Nuggets,1610612747,Los Angeles Lakers,108,114,Los Angeles Lakers,First Round
+2019-20,41900315,2020-09-26T00:00:00,1610612747,Los Angeles Lakers,1610612743,Denver Nuggets,117,107,Los Angeles Lakers,First Round
+2019-20,41900401,2020-09-30T00:00:00,1610612747,Los Angeles Lakers,1610612748,Miami Heat,116,98,Los Angeles Lakers,First Round
+2019-20,41900402,2020-10-02T00:00:00,1610612747,Los Angeles Lakers,1610612748,Miami Heat,124,114,Los Angeles Lakers,First Round
+2019-20,41900403,2020-10-04T00:00:00,1610612748,Miami Heat,1610612747,Los Angeles Lakers,115,104,Miami Heat,First Round
+2019-20,41900404,2020-10-06T00:00:00,1610612748,Miami Heat,1610612747,Los Angeles Lakers,96,102,Los Angeles Lakers,First Round
+2019-20,41900405,2020-10-09T00:00:00,1610612747,Los Angeles Lakers,1610612748,Miami Heat,108,111,Miami Heat,First Round
+2019-20,41900406,2020-10-11T00:00:00,1610612748,Miami Heat,1610612747,Los Angeles Lakers,93,106,Los Angeles Lakers,First Round
+2020-21,42000101,2021-05-23T00:00:00,1610612755,Philadelphia 76ers,1610612764,Washington Wizards,125,118,Philadelphia 76ers,First Round
+2020-21,42000102,2021-05-26T00:00:00,1610612755,Philadelphia 76ers,1610612764,Washington Wizards,120,95,Philadelphia 76ers,First Round
+2020-21,42000103,2021-05-29T00:00:00,1610612764,Washington Wizards,1610612755,Philadelphia 76ers,103,132,Philadelphia 76ers,First Round
+2020-21,42000104,2021-05-31T00:00:00,1610612764,Washington Wizards,1610612755,Philadelphia 76ers,122,114,Washington Wizards,First Round
+2020-21,42000105,2021-06-02T00:00:00,1610612755,Philadelphia 76ers,1610612764,Washington Wizards,129,112,Philadelphia 76ers,First Round
+2020-21,42000111,2021-05-22T00:00:00,1610612751,Brooklyn Nets,1610612738,Boston Celtics,104,93,Brooklyn Nets,First Round
+2020-21,42000112,2021-05-25T00:00:00,1610612751,Brooklyn Nets,1610612738,Boston Celtics,130,108,Brooklyn Nets,First Round
+2020-21,42000113,2021-05-28T00:00:00,1610612738,Boston Celtics,1610612751,Brooklyn Nets,125,119,Boston Celtics,First Round
+2020-21,42000114,2021-05-30T00:00:00,1610612738,Boston Celtics,1610612751,Brooklyn Nets,126,141,Brooklyn Nets,First Round
+2020-21,42000115,2021-06-01T00:00:00,1610612751,Brooklyn Nets,1610612738,Boston Celtics,123,109,Brooklyn Nets,First Round
+2020-21,42000121,2021-05-22T00:00:00,1610612749,Milwaukee Bucks,1610612748,Miami Heat,109,107,Milwaukee Bucks,First Round
+2020-21,42000122,2021-05-24T00:00:00,1610612749,Milwaukee Bucks,1610612748,Miami Heat,132,98,Milwaukee Bucks,First Round
+2020-21,42000123,2021-05-27T00:00:00,1610612748,Miami Heat,1610612749,Milwaukee Bucks,84,113,Milwaukee Bucks,First Round
+2020-21,42000124,2021-05-29T00:00:00,1610612748,Miami Heat,1610612749,Milwaukee Bucks,103,120,Milwaukee Bucks,First Round
+2020-21,42000131,2021-05-23T00:00:00,1610612752,New York Knicks,1610612737,Atlanta Hawks,105,107,Atlanta Hawks,First Round
+2020-21,42000132,2021-05-26T00:00:00,1610612752,New York Knicks,1610612737,Atlanta Hawks,101,92,New York Knicks,First Round
+2020-21,42000133,2021-05-28T00:00:00,1610612737,Atlanta Hawks,1610612752,New York Knicks,105,94,Atlanta Hawks,First Round
+2020-21,42000134,2021-05-30T00:00:00,1610612737,Atlanta Hawks,1610612752,New York Knicks,113,96,Atlanta Hawks,First Round
+2020-21,42000135,2021-06-02T00:00:00,1610612752,New York Knicks,1610612737,Atlanta Hawks,89,103,Atlanta Hawks,First Round
+2020-21,42000141,2021-05-23T00:00:00,1610612762,Utah Jazz,1610612763,Memphis Grizzlies,109,112,Memphis Grizzlies,First Round
+2020-21,42000142,2021-05-26T00:00:00,1610612762,Utah Jazz,1610612763,Memphis Grizzlies,141,129,Utah Jazz,First Round
+2020-21,42000143,2021-05-29T00:00:00,1610612763,Memphis Grizzlies,1610612762,Utah Jazz,111,121,Utah Jazz,First Round
+2020-21,42000144,2021-05-31T00:00:00,1610612763,Memphis Grizzlies,1610612762,Utah Jazz,113,120,Utah Jazz,First Round
+2020-21,42000145,2021-06-02T00:00:00,1610612762,Utah Jazz,1610612763,Memphis Grizzlies,126,110,Utah Jazz,First Round
+2020-21,42000151,2021-05-23T00:00:00,1610612756,Phoenix Suns,1610612747,Los Angeles Lakers,99,90,Phoenix Suns,First Round
+2020-21,42000152,2021-05-25T00:00:00,1610612756,Phoenix Suns,1610612747,Los Angeles Lakers,102,109,Los Angeles Lakers,First Round
+2020-21,42000153,2021-05-27T00:00:00,1610612747,Los Angeles Lakers,1610612756,Phoenix Suns,109,95,Los Angeles Lakers,First Round
+2020-21,42000154,2021-05-30T00:00:00,1610612747,Los Angeles Lakers,1610612756,Phoenix Suns,92,100,Phoenix Suns,First Round
+2020-21,42000155,2021-06-01T00:00:00,1610612756,Phoenix Suns,1610612747,Los Angeles Lakers,115,85,Phoenix Suns,First Round
+2020-21,42000156,2021-06-03T00:00:00,1610612747,Los Angeles Lakers,1610612756,Phoenix Suns,100,113,Phoenix Suns,First Round
+2020-21,42000161,2021-05-22T00:00:00,1610612743,Denver Nuggets,1610612757,Portland Trail Blazers,109,123,Portland Trail Blazers,First Round
+2020-21,42000162,2021-05-24T00:00:00,1610612743,Denver Nuggets,1610612757,Portland Trail Blazers,128,109,Denver Nuggets,First Round
+2020-21,42000163,2021-05-27T00:00:00,1610612757,Portland Trail Blazers,1610612743,Denver Nuggets,115,120,Denver Nuggets,First Round
+2020-21,42000164,2021-05-29T00:00:00,1610612757,Portland Trail Blazers,1610612743,Denver Nuggets,115,95,Portland Trail Blazers,First Round
+2020-21,42000165,2021-06-01T00:00:00,1610612743,Denver Nuggets,1610612757,Portland Trail Blazers,147,140,Denver Nuggets,First Round
+2020-21,42000166,2021-06-03T00:00:00,1610612757,Portland Trail Blazers,1610612743,Denver Nuggets,115,126,Denver Nuggets,First Round
+2020-21,42000171,2021-05-22T00:00:00,1610612746,LA Clippers,1610612742,Dallas Mavericks,103,113,Dallas Mavericks,First Round
+2020-21,42000172,2021-05-25T00:00:00,1610612746,LA Clippers,1610612742,Dallas Mavericks,121,127,Dallas Mavericks,First Round
+2020-21,42000173,2021-05-28T00:00:00,1610612742,Dallas Mavericks,1610612746,LA Clippers,108,118,LA Clippers,First Round
+2020-21,42000174,2021-05-30T00:00:00,1610612742,Dallas Mavericks,1610612746,LA Clippers,81,106,LA Clippers,First Round
+2020-21,42000175,2021-06-02T00:00:00,1610612746,LA Clippers,1610612742,Dallas Mavericks,100,105,Dallas Mavericks,First Round
+2020-21,42000176,2021-06-04T00:00:00,1610612742,Dallas Mavericks,1610612746,LA Clippers,97,104,LA Clippers,First Round
+2020-21,42000177,2021-06-06T00:00:00,1610612746,LA Clippers,1610612742,Dallas Mavericks,126,111,LA Clippers,First Round
+2020-21,42000201,2021-06-06T00:00:00,1610612755,Philadelphia 76ers,1610612737,Atlanta Hawks,124,128,Atlanta Hawks,First Round
+2020-21,42000202,2021-06-08T00:00:00,1610612755,Philadelphia 76ers,1610612737,Atlanta Hawks,118,102,Philadelphia 76ers,First Round
+2020-21,42000203,2021-06-11T00:00:00,1610612737,Atlanta Hawks,1610612755,Philadelphia 76ers,111,127,Philadelphia 76ers,First Round
+2020-21,42000204,2021-06-14T00:00:00,1610612737,Atlanta Hawks,1610612755,Philadelphia 76ers,103,100,Atlanta Hawks,First Round
+2020-21,42000205,2021-06-16T00:00:00,1610612755,Philadelphia 76ers,1610612737,Atlanta Hawks,106,109,Atlanta Hawks,First Round
+2020-21,42000206,2021-06-18T00:00:00,1610612737,Atlanta Hawks,1610612755,Philadelphia 76ers,99,104,Philadelphia 76ers,First Round
+2020-21,42000207,2021-06-20T00:00:00,1610612755,Philadelphia 76ers,1610612737,Atlanta Hawks,96,103,Atlanta Hawks,First Round
+2020-21,42000211,2021-06-05T00:00:00,1610612751,Brooklyn Nets,1610612749,Milwaukee Bucks,115,107,Brooklyn Nets,First Round
+2020-21,42000212,2021-06-07T00:00:00,1610612751,Brooklyn Nets,1610612749,Milwaukee Bucks,125,86,Brooklyn Nets,First Round
+2020-21,42000213,2021-06-10T00:00:00,1610612749,Milwaukee Bucks,1610612751,Brooklyn Nets,86,83,Milwaukee Bucks,First Round
+2020-21,42000214,2021-06-13T00:00:00,1610612749,Milwaukee Bucks,1610612751,Brooklyn Nets,107,96,Milwaukee Bucks,First Round
+2020-21,42000215,2021-06-15T00:00:00,1610612751,Brooklyn Nets,1610612749,Milwaukee Bucks,114,108,Brooklyn Nets,First Round
+2020-21,42000216,2021-06-17T00:00:00,1610612749,Milwaukee Bucks,1610612751,Brooklyn Nets,104,89,Milwaukee Bucks,First Round
+2020-21,42000217,2021-06-19T00:00:00,1610612751,Brooklyn Nets,1610612749,Milwaukee Bucks,111,115,Milwaukee Bucks,First Round
+2020-21,42000221,2021-06-08T00:00:00,1610612762,Utah Jazz,1610612746,LA Clippers,112,109,Utah Jazz,First Round
+2020-21,42000222,2021-06-10T00:00:00,1610612762,Utah Jazz,1610612746,LA Clippers,117,111,Utah Jazz,First Round
+2020-21,42000223,2021-06-12T00:00:00,1610612746,LA Clippers,1610612762,Utah Jazz,132,106,LA Clippers,First Round
+2020-21,42000224,2021-06-14T00:00:00,1610612746,LA Clippers,1610612762,Utah Jazz,118,104,LA Clippers,First Round
+2020-21,42000225,2021-06-16T00:00:00,1610612762,Utah Jazz,1610612746,LA Clippers,111,119,LA Clippers,First Round
+2020-21,42000226,2021-06-18T00:00:00,1610612746,LA Clippers,1610612762,Utah Jazz,131,119,LA Clippers,First Round
+2020-21,42000231,2021-06-07T00:00:00,1610612756,Phoenix Suns,1610612743,Denver Nuggets,122,105,Phoenix Suns,First Round
+2020-21,42000232,2021-06-09T00:00:00,1610612756,Phoenix Suns,1610612743,Denver Nuggets,123,98,Phoenix Suns,First Round
+2020-21,42000233,2021-06-11T00:00:00,1610612743,Denver Nuggets,1610612756,Phoenix Suns,102,116,Phoenix Suns,First Round
+2020-21,42000234,2021-06-13T00:00:00,1610612743,Denver Nuggets,1610612756,Phoenix Suns,118,125,Phoenix Suns,First Round
+2020-21,42000301,2021-06-23T00:00:00,1610612749,Milwaukee Bucks,1610612737,Atlanta Hawks,113,116,Atlanta Hawks,First Round
+2020-21,42000302,2021-06-25T00:00:00,1610612749,Milwaukee Bucks,1610612737,Atlanta Hawks,125,91,Milwaukee Bucks,First Round
+2020-21,42000303,2021-06-27T00:00:00,1610612737,Atlanta Hawks,1610612749,Milwaukee Bucks,102,113,Milwaukee Bucks,First Round
+2020-21,42000304,2021-06-29T00:00:00,1610612737,Atlanta Hawks,1610612749,Milwaukee Bucks,110,88,Atlanta Hawks,First Round
+2020-21,42000305,2021-07-01T00:00:00,1610612749,Milwaukee Bucks,1610612737,Atlanta Hawks,123,112,Milwaukee Bucks,First Round
+2020-21,42000306,2021-07-03T00:00:00,1610612737,Atlanta Hawks,1610612749,Milwaukee Bucks,107,118,Milwaukee Bucks,First Round
+2020-21,42000311,2021-06-20T00:00:00,1610612756,Phoenix Suns,1610612746,LA Clippers,120,114,Phoenix Suns,First Round
+2020-21,42000312,2021-06-22T00:00:00,1610612756,Phoenix Suns,1610612746,LA Clippers,104,103,Phoenix Suns,First Round
+2020-21,42000313,2021-06-24T00:00:00,1610612746,LA Clippers,1610612756,Phoenix Suns,106,92,LA Clippers,First Round
+2020-21,42000314,2021-06-26T00:00:00,1610612746,LA Clippers,1610612756,Phoenix Suns,80,84,Phoenix Suns,First Round
+2020-21,42000315,2021-06-28T00:00:00,1610612756,Phoenix Suns,1610612746,LA Clippers,102,116,LA Clippers,First Round
+2020-21,42000316,2021-06-30T00:00:00,1610612746,LA Clippers,1610612756,Phoenix Suns,103,130,Phoenix Suns,First Round
+2020-21,42000401,2021-07-06T00:00:00,1610612756,Phoenix Suns,1610612749,Milwaukee Bucks,118,105,Phoenix Suns,First Round
+2020-21,42000402,2021-07-08T00:00:00,1610612756,Phoenix Suns,1610612749,Milwaukee Bucks,118,108,Phoenix Suns,First Round
+2020-21,42000403,2021-07-11T00:00:00,1610612749,Milwaukee Bucks,1610612756,Phoenix Suns,120,100,Milwaukee Bucks,First Round
+2020-21,42000404,2021-07-14T00:00:00,1610612749,Milwaukee Bucks,1610612756,Phoenix Suns,109,103,Milwaukee Bucks,First Round
+2020-21,42000405,2021-07-17T00:00:00,1610612756,Phoenix Suns,1610612749,Milwaukee Bucks,119,123,Milwaukee Bucks,First Round
+2020-21,42000406,2021-07-20T00:00:00,1610612749,Milwaukee Bucks,1610612756,Phoenix Suns,105,98,Milwaukee Bucks,First Round
+2021-22,42100101,2022-04-17T00:00:00,1610612748,Miami Heat,1610612737,Atlanta Hawks,115,91,Miami Heat,First Round
+2021-22,42100102,2022-04-19T00:00:00,1610612748,Miami Heat,1610612737,Atlanta Hawks,115,105,Miami Heat,First Round
+2021-22,42100103,2022-04-22T00:00:00,1610612737,Atlanta Hawks,1610612748,Miami Heat,111,110,Atlanta Hawks,First Round
+2021-22,42100104,2022-04-24T00:00:00,1610612737,Atlanta Hawks,1610612748,Miami Heat,86,110,Miami Heat,First Round
+2021-22,42100105,2022-04-26T00:00:00,1610612748,Miami Heat,1610612737,Atlanta Hawks,97,94,Miami Heat,First Round
+2021-22,42100111,2022-04-17T00:00:00,1610612738,Boston Celtics,1610612751,Brooklyn Nets,115,114,Boston Celtics,First Round
+2021-22,42100112,2022-04-20T00:00:00,1610612738,Boston Celtics,1610612751,Brooklyn Nets,114,107,Boston Celtics,First Round
+2021-22,42100113,2022-04-23T00:00:00,1610612751,Brooklyn Nets,1610612738,Boston Celtics,103,109,Boston Celtics,First Round
+2021-22,42100114,2022-04-25T00:00:00,1610612751,Brooklyn Nets,1610612738,Boston Celtics,112,116,Boston Celtics,First Round
+2021-22,42100121,2022-04-17T00:00:00,1610612749,Milwaukee Bucks,1610612741,Chicago Bulls,93,86,Milwaukee Bucks,First Round
+2021-22,42100122,2022-04-20T00:00:00,1610612749,Milwaukee Bucks,1610612741,Chicago Bulls,110,114,Chicago Bulls,First Round
+2021-22,42100123,2022-04-22T00:00:00,1610612741,Chicago Bulls,1610612749,Milwaukee Bucks,81,111,Milwaukee Bucks,First Round
+2021-22,42100124,2022-04-24T00:00:00,1610612741,Chicago Bulls,1610612749,Milwaukee Bucks,95,119,Milwaukee Bucks,First Round
+2021-22,42100125,2022-04-27T00:00:00,1610612749,Milwaukee Bucks,1610612741,Chicago Bulls,116,100,Milwaukee Bucks,First Round
+2021-22,42100131,2022-04-16T00:00:00,1610612755,Philadelphia 76ers,1610612761,Toronto Raptors,131,111,Philadelphia 76ers,First Round
+2021-22,42100132,2022-04-18T00:00:00,1610612755,Philadelphia 76ers,1610612761,Toronto Raptors,112,97,Philadelphia 76ers,First Round
+2021-22,42100133,2022-04-20T00:00:00,1610612761,Toronto Raptors,1610612755,Philadelphia 76ers,101,104,Philadelphia 76ers,First Round
+2021-22,42100134,2022-04-23T00:00:00,1610612761,Toronto Raptors,1610612755,Philadelphia 76ers,110,102,Toronto Raptors,First Round
+2021-22,42100135,2022-04-25T00:00:00,1610612755,Philadelphia 76ers,1610612761,Toronto Raptors,88,103,Toronto Raptors,First Round
+2021-22,42100136,2022-04-28T00:00:00,1610612761,Toronto Raptors,1610612755,Philadelphia 76ers,97,132,Philadelphia 76ers,First Round
+2021-22,42100141,2022-04-17T00:00:00,1610612756,Phoenix Suns,1610612740,New Orleans Pelicans,110,99,Phoenix Suns,First Round
+2021-22,42100142,2022-04-19T00:00:00,1610612756,Phoenix Suns,1610612740,New Orleans Pelicans,114,125,New Orleans Pelicans,First Round
+2021-22,42100143,2022-04-22T00:00:00,1610612740,New Orleans Pelicans,1610612756,Phoenix Suns,111,114,Phoenix Suns,First Round
+2021-22,42100144,2022-04-24T00:00:00,1610612740,New Orleans Pelicans,1610612756,Phoenix Suns,118,103,New Orleans Pelicans,First Round
+2021-22,42100145,2022-04-26T00:00:00,1610612756,Phoenix Suns,1610612740,New Orleans Pelicans,112,97,Phoenix Suns,First Round
+2021-22,42100146,2022-04-28T00:00:00,1610612740,New Orleans Pelicans,1610612756,Phoenix Suns,109,115,Phoenix Suns,First Round
+2021-22,42100151,2022-04-16T00:00:00,1610612763,Memphis Grizzlies,1610612750,Minnesota Timberwolves,117,130,Minnesota Timberwolves,First Round
+2021-22,42100152,2022-04-19T00:00:00,1610612763,Memphis Grizzlies,1610612750,Minnesota Timberwolves,124,96,Memphis Grizzlies,First Round
+2021-22,42100153,2022-04-21T00:00:00,1610612750,Minnesota Timberwolves,1610612763,Memphis Grizzlies,95,104,Memphis Grizzlies,First Round
+2021-22,42100154,2022-04-23T00:00:00,1610612750,Minnesota Timberwolves,1610612763,Memphis Grizzlies,119,118,Minnesota Timberwolves,First Round
+2021-22,42100155,2022-04-26T00:00:00,1610612763,Memphis Grizzlies,1610612750,Minnesota Timberwolves,111,109,Memphis Grizzlies,First Round
+2021-22,42100156,2022-04-29T00:00:00,1610612750,Minnesota Timberwolves,1610612763,Memphis Grizzlies,106,114,Memphis Grizzlies,First Round
+2021-22,42100161,2022-04-16T00:00:00,1610612744,Golden State Warriors,1610612743,Denver Nuggets,123,107,Golden State Warriors,First Round
+2021-22,42100162,2022-04-18T00:00:00,1610612744,Golden State Warriors,1610612743,Denver Nuggets,126,106,Golden State Warriors,First Round
+2021-22,42100163,2022-04-21T00:00:00,1610612743,Denver Nuggets,1610612744,Golden State Warriors,113,118,Golden State Warriors,First Round
+2021-22,42100164,2022-04-24T00:00:00,1610612743,Denver Nuggets,1610612744,Golden State Warriors,126,121,Denver Nuggets,First Round
+2021-22,42100165,2022-04-27T00:00:00,1610612744,Golden State Warriors,1610612743,Denver Nuggets,102,98,Golden State Warriors,First Round
+2021-22,42100171,2022-04-16T00:00:00,1610612742,Dallas Mavericks,1610612762,Utah Jazz,93,99,Utah Jazz,First Round
+2021-22,42100172,2022-04-18T00:00:00,1610612742,Dallas Mavericks,1610612762,Utah Jazz,110,104,Dallas Mavericks,First Round
+2021-22,42100173,2022-04-21T00:00:00,1610612762,Utah Jazz,1610612742,Dallas Mavericks,118,126,Dallas Mavericks,First Round
+2021-22,42100174,2022-04-23T00:00:00,1610612762,Utah Jazz,1610612742,Dallas Mavericks,100,99,Utah Jazz,First Round
+2021-22,42100175,2022-04-25T00:00:00,1610612742,Dallas Mavericks,1610612762,Utah Jazz,102,77,Dallas Mavericks,First Round
+2021-22,42100176,2022-04-28T00:00:00,1610612762,Utah Jazz,1610612742,Dallas Mavericks,96,98,Dallas Mavericks,First Round
+2021-22,42100201,2022-05-02T00:00:00,1610612748,Miami Heat,1610612755,Philadelphia 76ers,106,92,Miami Heat,First Round
+2021-22,42100202,2022-05-04T00:00:00,1610612748,Miami Heat,1610612755,Philadelphia 76ers,119,103,Miami Heat,First Round
+2021-22,42100203,2022-05-06T00:00:00,1610612755,Philadelphia 76ers,1610612748,Miami Heat,99,79,Philadelphia 76ers,First Round
+2021-22,42100204,2022-05-08T00:00:00,1610612755,Philadelphia 76ers,1610612748,Miami Heat,116,108,Philadelphia 76ers,First Round
+2021-22,42100205,2022-05-10T00:00:00,1610612748,Miami Heat,1610612755,Philadelphia 76ers,120,85,Miami Heat,First Round
+2021-22,42100206,2022-05-12T00:00:00,1610612755,Philadelphia 76ers,1610612748,Miami Heat,90,99,Miami Heat,First Round
+2021-22,42100211,2022-05-01T00:00:00,1610612738,Boston Celtics,1610612749,Milwaukee Bucks,89,101,Milwaukee Bucks,First Round
+2021-22,42100212,2022-05-03T00:00:00,1610612738,Boston Celtics,1610612749,Milwaukee Bucks,109,86,Boston Celtics,First Round
+2021-22,42100213,2022-05-07T00:00:00,1610612749,Milwaukee Bucks,1610612738,Boston Celtics,103,101,Milwaukee Bucks,First Round
+2021-22,42100214,2022-05-09T00:00:00,1610612749,Milwaukee Bucks,1610612738,Boston Celtics,108,116,Boston Celtics,First Round
+2021-22,42100215,2022-05-11T00:00:00,1610612738,Boston Celtics,1610612749,Milwaukee Bucks,107,110,Milwaukee Bucks,First Round
+2021-22,42100216,2022-05-13T00:00:00,1610612749,Milwaukee Bucks,1610612738,Boston Celtics,95,108,Boston Celtics,First Round
+2021-22,42100217,2022-05-15T00:00:00,1610612738,Boston Celtics,1610612749,Milwaukee Bucks,109,81,Boston Celtics,First Round
+2021-22,42100221,2022-05-02T00:00:00,1610612756,Phoenix Suns,1610612742,Dallas Mavericks,121,114,Phoenix Suns,First Round
+2021-22,42100222,2022-05-04T00:00:00,1610612756,Phoenix Suns,1610612742,Dallas Mavericks,129,109,Phoenix Suns,First Round
+2021-22,42100223,2022-05-06T00:00:00,1610612742,Dallas Mavericks,1610612756,Phoenix Suns,103,94,Dallas Mavericks,First Round
+2021-22,42100224,2022-05-08T00:00:00,1610612742,Dallas Mavericks,1610612756,Phoenix Suns,111,101,Dallas Mavericks,First Round
+2021-22,42100225,2022-05-10T00:00:00,1610612756,Phoenix Suns,1610612742,Dallas Mavericks,110,80,Phoenix Suns,First Round
+2021-22,42100226,2022-05-12T00:00:00,1610612742,Dallas Mavericks,1610612756,Phoenix Suns,113,86,Dallas Mavericks,First Round
+2021-22,42100227,2022-05-15T00:00:00,1610612756,Phoenix Suns,1610612742,Dallas Mavericks,90,123,Dallas Mavericks,First Round
+2021-22,42100231,2022-05-01T00:00:00,1610612763,Memphis Grizzlies,1610612744,Golden State Warriors,116,117,Golden State Warriors,First Round
+2021-22,42100232,2022-05-03T00:00:00,1610612763,Memphis Grizzlies,1610612744,Golden State Warriors,106,101,Memphis Grizzlies,First Round
+2021-22,42100233,2022-05-07T00:00:00,1610612744,Golden State Warriors,1610612763,Memphis Grizzlies,142,112,Golden State Warriors,First Round
+2021-22,42100234,2022-05-09T00:00:00,1610612744,Golden State Warriors,1610612763,Memphis Grizzlies,101,98,Golden State Warriors,First Round
+2021-22,42100235,2022-05-11T00:00:00,1610612763,Memphis Grizzlies,1610612744,Golden State Warriors,134,95,Memphis Grizzlies,First Round
+2021-22,42100236,2022-05-13T00:00:00,1610612744,Golden State Warriors,1610612763,Memphis Grizzlies,110,96,Golden State Warriors,First Round
+2021-22,42100301,2022-05-17T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,118,107,Miami Heat,First Round
+2021-22,42100302,2022-05-19T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,102,127,Boston Celtics,First Round
+2021-22,42100303,2022-05-21T00:00:00,1610612738,Boston Celtics,1610612748,Miami Heat,103,109,Miami Heat,First Round
+2021-22,42100304,2022-05-23T00:00:00,1610612738,Boston Celtics,1610612748,Miami Heat,102,82,Boston Celtics,First Round
+2021-22,42100305,2022-05-25T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,80,93,Boston Celtics,First Round
+2021-22,42100306,2022-05-27T00:00:00,1610612738,Boston Celtics,1610612748,Miami Heat,103,111,Miami Heat,First Round
+2021-22,42100307,2022-05-29T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,96,100,Boston Celtics,First Round
+2021-22,42100311,2022-05-18T00:00:00,1610612744,Golden State Warriors,1610612742,Dallas Mavericks,112,87,Golden State Warriors,First Round
+2021-22,42100312,2022-05-20T00:00:00,1610612744,Golden State Warriors,1610612742,Dallas Mavericks,126,117,Golden State Warriors,First Round
+2021-22,42100313,2022-05-22T00:00:00,1610612742,Dallas Mavericks,1610612744,Golden State Warriors,100,109,Golden State Warriors,First Round
+2021-22,42100314,2022-05-24T00:00:00,1610612742,Dallas Mavericks,1610612744,Golden State Warriors,119,109,Dallas Mavericks,First Round
+2021-22,42100315,2022-05-26T00:00:00,1610612744,Golden State Warriors,1610612742,Dallas Mavericks,120,110,Golden State Warriors,First Round
+2021-22,42100401,2022-06-02T00:00:00,1610612744,Golden State Warriors,1610612738,Boston Celtics,108,120,Boston Celtics,First Round
+2021-22,42100402,2022-06-05T00:00:00,1610612744,Golden State Warriors,1610612738,Boston Celtics,107,88,Golden State Warriors,First Round
+2021-22,42100403,2022-06-08T00:00:00,1610612738,Boston Celtics,1610612744,Golden State Warriors,116,100,Boston Celtics,First Round
+2021-22,42100404,2022-06-10T00:00:00,1610612738,Boston Celtics,1610612744,Golden State Warriors,97,107,Golden State Warriors,First Round
+2021-22,42100405,2022-06-13T00:00:00,1610612744,Golden State Warriors,1610612738,Boston Celtics,104,94,Golden State Warriors,First Round
+2021-22,42100406,2022-06-16T00:00:00,1610612738,Boston Celtics,1610612744,Golden State Warriors,90,103,Golden State Warriors,First Round
+2022-23,42200101,2023-04-16T00:00:00,1610612749,Milwaukee Bucks,1610612748,Miami Heat,117,130,Miami Heat,First Round
+2022-23,42200102,2023-04-19T00:00:00,1610612749,Milwaukee Bucks,1610612748,Miami Heat,138,122,Milwaukee Bucks,First Round
+2022-23,42200103,2023-04-22T00:00:00,1610612748,Miami Heat,1610612749,Milwaukee Bucks,121,99,Miami Heat,First Round
+2022-23,42200104,2023-04-24T00:00:00,1610612748,Miami Heat,1610612749,Milwaukee Bucks,119,114,Miami Heat,First Round
+2022-23,42200105,2023-04-26T00:00:00,1610612749,Milwaukee Bucks,1610612748,Miami Heat,126,128,Miami Heat,First Round
+2022-23,42200111,2023-04-15T00:00:00,1610612738,Boston Celtics,1610612737,Atlanta Hawks,112,99,Boston Celtics,First Round
+2022-23,42200112,2023-04-18T00:00:00,1610612738,Boston Celtics,1610612737,Atlanta Hawks,119,106,Boston Celtics,First Round
+2022-23,42200113,2023-04-21T00:00:00,1610612737,Atlanta Hawks,1610612738,Boston Celtics,130,122,Atlanta Hawks,First Round
+2022-23,42200114,2023-04-23T00:00:00,1610612737,Atlanta Hawks,1610612738,Boston Celtics,121,129,Boston Celtics,First Round
+2022-23,42200115,2023-04-25T00:00:00,1610612738,Boston Celtics,1610612737,Atlanta Hawks,117,119,Atlanta Hawks,First Round
+2022-23,42200116,2023-04-27T00:00:00,1610612737,Atlanta Hawks,1610612738,Boston Celtics,120,128,Boston Celtics,First Round
+2022-23,42200121,2023-04-15T00:00:00,1610612755,Philadelphia 76ers,1610612751,Brooklyn Nets,121,101,Philadelphia 76ers,First Round
+2022-23,42200122,2023-04-17T00:00:00,1610612755,Philadelphia 76ers,1610612751,Brooklyn Nets,96,84,Philadelphia 76ers,First Round
+2022-23,42200123,2023-04-20T00:00:00,1610612751,Brooklyn Nets,1610612755,Philadelphia 76ers,97,102,Philadelphia 76ers,First Round
+2022-23,42200124,2023-04-22T00:00:00,1610612751,Brooklyn Nets,1610612755,Philadelphia 76ers,88,96,Philadelphia 76ers,First Round
+2022-23,42200131,2023-04-15T00:00:00,1610612739,Cleveland Cavaliers,1610612752,New York Knicks,97,101,New York Knicks,First Round
+2022-23,42200132,2023-04-18T00:00:00,1610612739,Cleveland Cavaliers,1610612752,New York Knicks,107,90,Cleveland Cavaliers,First Round
+2022-23,42200133,2023-04-21T00:00:00,1610612752,New York Knicks,1610612739,Cleveland Cavaliers,99,79,New York Knicks,First Round
+2022-23,42200134,2023-04-23T00:00:00,1610612752,New York Knicks,1610612739,Cleveland Cavaliers,102,93,New York Knicks,First Round
+2022-23,42200135,2023-04-26T00:00:00,1610612739,Cleveland Cavaliers,1610612752,New York Knicks,95,106,New York Knicks,First Round
+2022-23,42200141,2023-04-16T00:00:00,1610612743,Denver Nuggets,1610612750,Minnesota Timberwolves,109,80,Denver Nuggets,First Round
+2022-23,42200142,2023-04-19T00:00:00,1610612743,Denver Nuggets,1610612750,Minnesota Timberwolves,122,113,Denver Nuggets,First Round
+2022-23,42200143,2023-04-21T00:00:00,1610612750,Minnesota Timberwolves,1610612743,Denver Nuggets,111,120,Denver Nuggets,First Round
+2022-23,42200144,2023-04-23T00:00:00,1610612750,Minnesota Timberwolves,1610612743,Denver Nuggets,114,108,Minnesota Timberwolves,First Round
+2022-23,42200145,2023-04-25T00:00:00,1610612743,Denver Nuggets,1610612750,Minnesota Timberwolves,112,109,Denver Nuggets,First Round
+2022-23,42200151,2023-04-16T00:00:00,1610612763,Memphis Grizzlies,1610612747,Los Angeles Lakers,112,128,Los Angeles Lakers,First Round
+2022-23,42200152,2023-04-19T00:00:00,1610612763,Memphis Grizzlies,1610612747,Los Angeles Lakers,103,93,Memphis Grizzlies,First Round
+2022-23,42200153,2023-04-22T00:00:00,1610612747,Los Angeles Lakers,1610612763,Memphis Grizzlies,111,101,Los Angeles Lakers,First Round
+2022-23,42200154,2023-04-24T00:00:00,1610612747,Los Angeles Lakers,1610612763,Memphis Grizzlies,117,111,Los Angeles Lakers,First Round
+2022-23,42200155,2023-04-26T00:00:00,1610612763,Memphis Grizzlies,1610612747,Los Angeles Lakers,116,99,Memphis Grizzlies,First Round
+2022-23,42200156,2023-04-28T00:00:00,1610612747,Los Angeles Lakers,1610612763,Memphis Grizzlies,125,85,Los Angeles Lakers,First Round
+2022-23,42200161,2023-04-15T00:00:00,1610612758,Sacramento Kings,1610612744,Golden State Warriors,126,123,Sacramento Kings,First Round
+2022-23,42200162,2023-04-17T00:00:00,1610612758,Sacramento Kings,1610612744,Golden State Warriors,114,106,Sacramento Kings,First Round
+2022-23,42200163,2023-04-20T00:00:00,1610612744,Golden State Warriors,1610612758,Sacramento Kings,114,97,Golden State Warriors,First Round
+2022-23,42200164,2023-04-23T00:00:00,1610612744,Golden State Warriors,1610612758,Sacramento Kings,126,125,Golden State Warriors,First Round
+2022-23,42200165,2023-04-26T00:00:00,1610612758,Sacramento Kings,1610612744,Golden State Warriors,116,123,Golden State Warriors,First Round
+2022-23,42200166,2023-04-28T00:00:00,1610612744,Golden State Warriors,1610612758,Sacramento Kings,99,118,Sacramento Kings,First Round
+2022-23,42200167,2023-04-30T00:00:00,1610612758,Sacramento Kings,1610612744,Golden State Warriors,100,120,Golden State Warriors,First Round
+2022-23,42200171,2023-04-16T00:00:00,1610612756,Phoenix Suns,1610612746,LA Clippers,110,115,LA Clippers,First Round
+2022-23,42200172,2023-04-18T00:00:00,1610612756,Phoenix Suns,1610612746,LA Clippers,123,109,Phoenix Suns,First Round
+2022-23,42200173,2023-04-20T00:00:00,1610612746,LA Clippers,1610612756,Phoenix Suns,124,129,Phoenix Suns,First Round
+2022-23,42200174,2023-04-22T00:00:00,1610612746,LA Clippers,1610612756,Phoenix Suns,100,112,Phoenix Suns,First Round
+2022-23,42200175,2023-04-25T00:00:00,1610612756,Phoenix Suns,1610612746,LA Clippers,136,130,Phoenix Suns,First Round
+2022-23,42200201,2023-04-30T00:00:00,1610612752,New York Knicks,1610612748,Miami Heat,101,108,Miami Heat,First Round
+2022-23,42200202,2023-05-02T00:00:00,1610612752,New York Knicks,1610612748,Miami Heat,111,105,New York Knicks,First Round
+2022-23,42200203,2023-05-06T00:00:00,1610612748,Miami Heat,1610612752,New York Knicks,105,86,Miami Heat,First Round
+2022-23,42200204,2023-05-08T00:00:00,1610612748,Miami Heat,1610612752,New York Knicks,109,101,Miami Heat,First Round
+2022-23,42200205,2023-05-10T00:00:00,1610612752,New York Knicks,1610612748,Miami Heat,112,103,New York Knicks,First Round
+2022-23,42200206,2023-05-12T00:00:00,1610612748,Miami Heat,1610612752,New York Knicks,96,92,Miami Heat,First Round
+2022-23,42200211,2023-05-01T00:00:00,1610612738,Boston Celtics,1610612755,Philadelphia 76ers,115,119,Philadelphia 76ers,First Round
+2022-23,42200212,2023-05-03T00:00:00,1610612738,Boston Celtics,1610612755,Philadelphia 76ers,121,87,Boston Celtics,First Round
+2022-23,42200213,2023-05-05T00:00:00,1610612755,Philadelphia 76ers,1610612738,Boston Celtics,102,114,Boston Celtics,First Round
+2022-23,42200214,2023-05-07T00:00:00,1610612755,Philadelphia 76ers,1610612738,Boston Celtics,116,115,Philadelphia 76ers,First Round
+2022-23,42200215,2023-05-09T00:00:00,1610612738,Boston Celtics,1610612755,Philadelphia 76ers,103,115,Philadelphia 76ers,First Round
+2022-23,42200216,2023-05-11T00:00:00,1610612755,Philadelphia 76ers,1610612738,Boston Celtics,86,95,Boston Celtics,First Round
+2022-23,42200217,2023-05-14T00:00:00,1610612738,Boston Celtics,1610612755,Philadelphia 76ers,112,88,Boston Celtics,First Round
+2022-23,42200221,2023-04-29T00:00:00,1610612743,Denver Nuggets,1610612756,Phoenix Suns,125,107,Denver Nuggets,First Round
+2022-23,42200222,2023-05-01T00:00:00,1610612743,Denver Nuggets,1610612756,Phoenix Suns,97,87,Denver Nuggets,First Round
+2022-23,42200223,2023-05-05T00:00:00,1610612756,Phoenix Suns,1610612743,Denver Nuggets,121,114,Phoenix Suns,First Round
+2022-23,42200224,2023-05-07T00:00:00,1610612756,Phoenix Suns,1610612743,Denver Nuggets,129,124,Phoenix Suns,First Round
+2022-23,42200225,2023-05-09T00:00:00,1610612743,Denver Nuggets,1610612756,Phoenix Suns,118,102,Denver Nuggets,First Round
+2022-23,42200226,2023-05-11T00:00:00,1610612756,Phoenix Suns,1610612743,Denver Nuggets,100,125,Denver Nuggets,First Round
+2022-23,42200231,2023-05-02T00:00:00,1610612744,Golden State Warriors,1610612747,Los Angeles Lakers,112,117,Los Angeles Lakers,First Round
+2022-23,42200232,2023-05-04T00:00:00,1610612744,Golden State Warriors,1610612747,Los Angeles Lakers,127,100,Golden State Warriors,First Round
+2022-23,42200233,2023-05-06T00:00:00,1610612747,Los Angeles Lakers,1610612744,Golden State Warriors,127,97,Los Angeles Lakers,First Round
+2022-23,42200234,2023-05-08T00:00:00,1610612747,Los Angeles Lakers,1610612744,Golden State Warriors,104,101,Los Angeles Lakers,First Round
+2022-23,42200235,2023-05-10T00:00:00,1610612744,Golden State Warriors,1610612747,Los Angeles Lakers,121,106,Golden State Warriors,First Round
+2022-23,42200236,2023-05-12T00:00:00,1610612747,Los Angeles Lakers,1610612744,Golden State Warriors,122,101,Los Angeles Lakers,First Round
+2022-23,42200301,2023-05-17T00:00:00,1610612738,Boston Celtics,1610612748,Miami Heat,116,123,Miami Heat,First Round
+2022-23,42200302,2023-05-19T00:00:00,1610612738,Boston Celtics,1610612748,Miami Heat,105,111,Miami Heat,First Round
+2022-23,42200303,2023-05-21T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,128,102,Miami Heat,First Round
+2022-23,42200304,2023-05-23T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,99,116,Boston Celtics,First Round
+2022-23,42200305,2023-05-25T00:00:00,1610612738,Boston Celtics,1610612748,Miami Heat,110,97,Boston Celtics,First Round
+2022-23,42200306,2023-05-27T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,103,104,Boston Celtics,First Round
+2022-23,42200307,2023-05-29T00:00:00,1610612738,Boston Celtics,1610612748,Miami Heat,84,103,Miami Heat,First Round
+2022-23,42200311,2023-05-16T00:00:00,1610612743,Denver Nuggets,1610612747,Los Angeles Lakers,132,126,Denver Nuggets,First Round
+2022-23,42200312,2023-05-18T00:00:00,1610612743,Denver Nuggets,1610612747,Los Angeles Lakers,108,103,Denver Nuggets,First Round
+2022-23,42200313,2023-05-20T00:00:00,1610612747,Los Angeles Lakers,1610612743,Denver Nuggets,108,119,Denver Nuggets,First Round
+2022-23,42200314,2023-05-22T00:00:00,1610612747,Los Angeles Lakers,1610612743,Denver Nuggets,111,113,Denver Nuggets,First Round
+2022-23,42200401,2023-06-01T00:00:00,1610612743,Denver Nuggets,1610612748,Miami Heat,104,93,Denver Nuggets,First Round
+2022-23,42200402,2023-06-04T00:00:00,1610612743,Denver Nuggets,1610612748,Miami Heat,108,111,Miami Heat,First Round
+2022-23,42200403,2023-06-07T00:00:00,1610612748,Miami Heat,1610612743,Denver Nuggets,94,109,Denver Nuggets,First Round
+2022-23,42200404,2023-06-09T00:00:00,1610612748,Miami Heat,1610612743,Denver Nuggets,95,108,Denver Nuggets,First Round
+2022-23,42200405,2023-06-12T00:00:00,1610612743,Denver Nuggets,1610612748,Miami Heat,94,89,Denver Nuggets,First Round
+2023-24,42300101,2024-04-21T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,94,114,Boston Celtics,First Round
+2023-24,42300102,2024-04-24T00:00:00,1610612738,Boston Celtics,1610612748,Miami Heat,101,111,Miami Heat,First Round
+2023-24,42300103,2024-04-27T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,84,104,Boston Celtics,First Round
+2023-24,42300104,2024-04-29T00:00:00,1610612748,Miami Heat,1610612738,Boston Celtics,88,102,Boston Celtics,First Round
+2023-24,42300105,2024-05-01T00:00:00,1610612738,Boston Celtics,1610612748,Miami Heat,118,84,Boston Celtics,First Round
+2023-24,42300111,2024-04-20T00:00:00,1610612755,Philadelphia 76ers,1610612752,New York Knicks,104,111,New York Knicks,First Round
+2023-24,42300112,2024-04-22T00:00:00,1610612755,Philadelphia 76ers,1610612752,New York Knicks,101,104,New York Knicks,First Round
+2023-24,42300113,2024-04-25T00:00:00,1610612755,Philadelphia 76ers,1610612752,New York Knicks,125,114,Philadelphia 76ers,First Round
+2023-24,42300114,2024-04-28T00:00:00,1610612755,Philadelphia 76ers,1610612752,New York Knicks,92,97,New York Knicks,First Round
+2023-24,42300115,2024-04-30T00:00:00,1610612752,New York Knicks,1610612755,Philadelphia 76ers,106,112,Philadelphia 76ers,First Round
+2023-24,42300116,2024-05-02T00:00:00,1610612755,Philadelphia 76ers,1610612752,New York Knicks,115,118,New York Knicks,First Round
+2023-24,42300121,2024-04-21T00:00:00,1610612754,Indiana Pacers,1610612749,Milwaukee Bucks,94,109,Milwaukee Bucks,First Round
+2023-24,42300122,2024-04-23T00:00:00,1610612749,Milwaukee Bucks,1610612754,Indiana Pacers,108,125,Indiana Pacers,First Round
+2023-24,42300123,2024-04-26T00:00:00,1610612754,Indiana Pacers,1610612749,Milwaukee Bucks,121,118,Indiana Pacers,First Round
+2023-24,42300124,2024-04-28T00:00:00,1610612754,Indiana Pacers,1610612749,Milwaukee Bucks,126,113,Indiana Pacers,First Round
+2023-24,42300125,2024-04-30T00:00:00,1610612749,Milwaukee Bucks,1610612754,Indiana Pacers,115,92,Milwaukee Bucks,First Round
+2023-24,42300126,2024-05-02T00:00:00,1610612754,Indiana Pacers,1610612749,Milwaukee Bucks,120,98,Indiana Pacers,First Round
+2023-24,42300131,2024-04-20T00:00:00,1610612753,Orlando Magic,1610612739,Cleveland Cavaliers,83,97,Cleveland Cavaliers,First Round
+2023-24,42300132,2024-04-22T00:00:00,1610612753,Orlando Magic,1610612739,Cleveland Cavaliers,86,96,Cleveland Cavaliers,First Round
+2023-24,42300133,2024-04-25T00:00:00,1610612753,Orlando Magic,1610612739,Cleveland Cavaliers,121,83,Orlando Magic,First Round
+2023-24,42300134,2024-04-27T00:00:00,1610612753,Orlando Magic,1610612739,Cleveland Cavaliers,112,89,Orlando Magic,First Round
+2023-24,42300135,2024-04-30T00:00:00,1610612739,Cleveland Cavaliers,1610612753,Orlando Magic,104,103,Cleveland Cavaliers,First Round
+2023-24,42300136,2024-05-03T00:00:00,1610612753,Orlando Magic,1610612739,Cleveland Cavaliers,103,96,Orlando Magic,First Round
+2023-24,42300137,2024-05-05T00:00:00,1610612739,Cleveland Cavaliers,1610612753,Orlando Magic,106,94,Cleveland Cavaliers,First Round
+2023-24,42300141,2024-04-21T00:00:00,1610612740,New Orleans Pelicans,1610612760,Oklahoma City Thunder,92,94,Oklahoma City Thunder,First Round
+2023-24,42300142,2024-04-24T00:00:00,1610612760,Oklahoma City Thunder,1610612740,New Orleans Pelicans,124,92,Oklahoma City Thunder,First Round
+2023-24,42300143,2024-04-27T00:00:00,1610612740,New Orleans Pelicans,1610612760,Oklahoma City Thunder,85,106,Oklahoma City Thunder,First Round
+2023-24,42300144,2024-04-29T00:00:00,1610612740,New Orleans Pelicans,1610612760,Oklahoma City Thunder,89,97,Oklahoma City Thunder,First Round
+2023-24,42300151,2024-04-20T00:00:00,1610612747,Los Angeles Lakers,1610612743,Denver Nuggets,103,114,Denver Nuggets,First Round
+2023-24,42300152,2024-04-22T00:00:00,1610612747,Los Angeles Lakers,1610612743,Denver Nuggets,99,101,Denver Nuggets,First Round
+2023-24,42300153,2024-04-25T00:00:00,1610612747,Los Angeles Lakers,1610612743,Denver Nuggets,105,112,Denver Nuggets,First Round
+2023-24,42300154,2024-04-27T00:00:00,1610612747,Los Angeles Lakers,1610612743,Denver Nuggets,119,108,Los Angeles Lakers,First Round
+2023-24,42300155,2024-04-29T00:00:00,1610612743,Denver Nuggets,1610612747,Los Angeles Lakers,108,106,Denver Nuggets,First Round
+2023-24,42300161,2024-04-20T00:00:00,1610612756,Phoenix Suns,1610612750,Minnesota Timberwolves,95,120,Minnesota Timberwolves,First Round
+2023-24,42300162,2024-04-23T00:00:00,1610612750,Minnesota Timberwolves,1610612756,Phoenix Suns,105,93,Minnesota Timberwolves,First Round
+2023-24,42300163,2024-04-26T00:00:00,1610612756,Phoenix Suns,1610612750,Minnesota Timberwolves,109,126,Minnesota Timberwolves,First Round
+2023-24,42300164,2024-04-28T00:00:00,1610612756,Phoenix Suns,1610612750,Minnesota Timberwolves,116,122,Minnesota Timberwolves,First Round
+2023-24,42300171,2024-04-21T00:00:00,1610612742,Dallas Mavericks,1610612746,LA Clippers,97,109,LA Clippers,First Round
+2023-24,42300172,2024-04-23T00:00:00,1610612746,LA Clippers,1610612742,Dallas Mavericks,93,96,Dallas Mavericks,First Round
+2023-24,42300173,2024-04-26T00:00:00,1610612742,Dallas Mavericks,1610612746,LA Clippers,101,90,Dallas Mavericks,First Round
+2023-24,42300174,2024-04-28T00:00:00,1610612742,Dallas Mavericks,1610612746,LA Clippers,111,116,LA Clippers,First Round
+2023-24,42300175,2024-05-01T00:00:00,1610612746,LA Clippers,1610612742,Dallas Mavericks,93,123,Dallas Mavericks,First Round
+2023-24,42300176,2024-05-03T00:00:00,1610612742,Dallas Mavericks,1610612746,LA Clippers,114,101,Dallas Mavericks,First Round
+2023-24,42300201,2024-05-07T00:00:00,1610612738,Boston Celtics,1610612739,Cleveland Cavaliers,120,95,Boston Celtics,First Round
+2023-24,42300202,2024-05-09T00:00:00,1610612738,Boston Celtics,1610612739,Cleveland Cavaliers,94,118,Cleveland Cavaliers,First Round
+2023-24,42300203,2024-05-11T00:00:00,1610612739,Cleveland Cavaliers,1610612738,Boston Celtics,93,106,Boston Celtics,First Round
+2023-24,42300204,2024-05-13T00:00:00,1610612739,Cleveland Cavaliers,1610612738,Boston Celtics,102,109,Boston Celtics,First Round
+2023-24,42300205,2024-05-15T00:00:00,1610612738,Boston Celtics,1610612739,Cleveland Cavaliers,113,98,Boston Celtics,First Round
+2023-24,42300211,2024-05-06T00:00:00,1610612752,New York Knicks,1610612754,Indiana Pacers,121,117,New York Knicks,First Round
+2023-24,42300212,2024-05-08T00:00:00,1610612752,New York Knicks,1610612754,Indiana Pacers,130,121,New York Knicks,First Round
+2023-24,42300213,2024-05-10T00:00:00,1610612754,Indiana Pacers,1610612752,New York Knicks,111,106,Indiana Pacers,First Round
+2023-24,42300214,2024-05-12T00:00:00,1610612754,Indiana Pacers,1610612752,New York Knicks,121,89,Indiana Pacers,First Round
+2023-24,42300215,2024-05-14T00:00:00,1610612752,New York Knicks,1610612754,Indiana Pacers,121,91,New York Knicks,First Round
+2023-24,42300216,2024-05-17T00:00:00,1610612754,Indiana Pacers,1610612752,New York Knicks,116,103,Indiana Pacers,First Round
+2023-24,42300217,2024-05-19T00:00:00,1610612752,New York Knicks,1610612754,Indiana Pacers,109,130,Indiana Pacers,First Round
+2023-24,42300221,2024-05-07T00:00:00,1610612760,Oklahoma City Thunder,1610612742,Dallas Mavericks,117,95,Oklahoma City Thunder,First Round
+2023-24,42300222,2024-05-09T00:00:00,1610612760,Oklahoma City Thunder,1610612742,Dallas Mavericks,110,119,Dallas Mavericks,First Round
+2023-24,42300223,2024-05-11T00:00:00,1610612742,Dallas Mavericks,1610612760,Oklahoma City Thunder,105,101,Dallas Mavericks,First Round
+2023-24,42300224,2024-05-13T00:00:00,1610612742,Dallas Mavericks,1610612760,Oklahoma City Thunder,96,100,Oklahoma City Thunder,First Round
+2023-24,42300225,2024-05-15T00:00:00,1610612760,Oklahoma City Thunder,1610612742,Dallas Mavericks,92,104,Dallas Mavericks,First Round
+2023-24,42300226,2024-05-18T00:00:00,1610612742,Dallas Mavericks,1610612760,Oklahoma City Thunder,117,116,Dallas Mavericks,First Round
+2023-24,42300231,2024-05-04T00:00:00,1610612743,Denver Nuggets,1610612750,Minnesota Timberwolves,99,106,Minnesota Timberwolves,First Round
+2023-24,42300232,2024-05-06T00:00:00,1610612743,Denver Nuggets,1610612750,Minnesota Timberwolves,80,106,Minnesota Timberwolves,First Round
+2023-24,42300233,2024-05-10T00:00:00,1610612750,Minnesota Timberwolves,1610612743,Denver Nuggets,90,117,Denver Nuggets,First Round
+2023-24,42300234,2024-05-12T00:00:00,1610612750,Minnesota Timberwolves,1610612743,Denver Nuggets,107,115,Denver Nuggets,First Round
+2023-24,42300235,2024-05-14T00:00:00,1610612743,Denver Nuggets,1610612750,Minnesota Timberwolves,112,97,Denver Nuggets,First Round
+2023-24,42300236,2024-05-16T00:00:00,1610612750,Minnesota Timberwolves,1610612743,Denver Nuggets,115,70,Minnesota Timberwolves,First Round
+2023-24,42300237,2024-05-19T00:00:00,1610612743,Denver Nuggets,1610612750,Minnesota Timberwolves,90,98,Minnesota Timberwolves,First Round
+2023-24,42300301,2024-05-21T00:00:00,1610612738,Boston Celtics,1610612754,Indiana Pacers,133,128,Boston Celtics,First Round
+2023-24,42300302,2024-05-23T00:00:00,1610612738,Boston Celtics,1610612754,Indiana Pacers,126,110,Boston Celtics,First Round
+2023-24,42300303,2024-05-25T00:00:00,1610612754,Indiana Pacers,1610612738,Boston Celtics,111,114,Boston Celtics,First Round
+2023-24,42300304,2024-05-27T00:00:00,1610612754,Indiana Pacers,1610612738,Boston Celtics,102,105,Boston Celtics,First Round
+2023-24,42300311,2024-05-22T00:00:00,1610612750,Minnesota Timberwolves,1610612742,Dallas Mavericks,105,108,Dallas Mavericks,First Round
+2023-24,42300312,2024-05-24T00:00:00,1610612750,Minnesota Timberwolves,1610612742,Dallas Mavericks,108,109,Dallas Mavericks,First Round
+2023-24,42300313,2024-05-26T00:00:00,1610612742,Dallas Mavericks,1610612750,Minnesota Timberwolves,116,107,Dallas Mavericks,First Round
+2023-24,42300314,2024-05-28T00:00:00,1610612742,Dallas Mavericks,1610612750,Minnesota Timberwolves,100,105,Minnesota Timberwolves,First Round
+2023-24,42300315,2024-05-30T00:00:00,1610612750,Minnesota Timberwolves,1610612742,Dallas Mavericks,103,124,Dallas Mavericks,First Round
+2023-24,42300401,2024-06-06T00:00:00,1610612738,Boston Celtics,1610612742,Dallas Mavericks,107,89,Boston Celtics,First Round
+2023-24,42300402,2024-06-09T00:00:00,1610612738,Boston Celtics,1610612742,Dallas Mavericks,105,98,Boston Celtics,First Round
+2023-24,42300403,2024-06-12T00:00:00,1610612742,Dallas Mavericks,1610612738,Boston Celtics,99,106,Boston Celtics,First Round
+2023-24,42300404,2024-06-14T00:00:00,1610612742,Dallas Mavericks,1610612738,Boston Celtics,122,84,Dallas Mavericks,First Round
+2023-24,42300405,2024-06-17T00:00:00,1610612738,Boston Celtics,1610612742,Dallas Mavericks,106,88,Boston Celtics,First Round

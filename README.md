@@ -52,3 +52,6 @@ The processed data includes approximately:
 `pip install -r requirements.txt`
 2. Acquire dataset by running `acquire_nba_training_dataset.py`
 3. Run the training notebook `NBA_Game_Prediction.py`
+4. Run the demo `nba_playoff_prediction_demo.py`
+5. Open browser and enter `http://127.0.0.1:7860` to view demo
+6. Select two teams and year to get prediction.

@@ -190,9 +190,9 @@ results.head(20)
 
 """# 11. Save the initial model"""
 
-joblib.dump(model, 'nba_logistic_regression_model.joblib')
-coefficient_table.to_csv('logistic_regression_coefficients.csv', index=False)
-results.to_csv('logistic_regression_test_predictions.csv', index=False)
+joblib.dump(model, 'output/nba_logistic_regression_model.joblib')
+coefficient_table.to_csv('output/logistic_regression_coefficients.csv', index=False)
+results.to_csv('output/logistic_regression_test_predictions.csv', index=False)
 
 print('Saved:')
 print('- nba_logistic_regression_model.joblib')

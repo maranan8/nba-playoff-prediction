@@ -49,6 +49,6 @@ The processed data includes approximately:
 
 ## How to use
 1. Install dependencies
-`pip install -r requirements.txt.`
+`pip install -r requirements.txt`
 2. Acquire dataset by running `acquire_nba_training_dataset.ipynb`
 3. Run the training notebook `NBA_Game_Prediction.ipynb`
